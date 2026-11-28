@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://saumil4721.github.io/sitemap.xml

@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saumil Shah · Supply Chain & Logistics Analyst</title>
+<meta name="theme-color" content="#0d0f11">
+<link rel="icon" type="image/png" href="favicon.png?v=2">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Saumil Shah · Supply Chain & Logistics Analyst">
+<meta property="og:description" content="Supply chain planning, inventory and logistics analytics. A supply chain control room with S&amp;OP, MRP, inventory and delivery reports.">
+<meta property="og:image" content="https://saumil4721.github.io/og.png">
+<meta property="og:url" content="https://saumil4721.github.io/">
+<link rel="canonical" href="https://saumil4721.github.io/">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Saumil Shah's portfolio: a supply chain control room with a network map and KPI tiles from plan to customer">
+<meta property="profile:first_name" content="Saumil"><meta property="profile:last_name" content="Shah">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Saumil Shah","description":"Supply chain planning, inventory management and logistics analytics","email":"mailto:saumilshah2412@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Mülheim an der Ruhr","addressCountry":"DE"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"University of Duisburg-Essen"},{"@type":"CollegeOrUniversity","name":"Gujarat Technological University"}],"knowsAbout":["Supply chain planning","Inventory management","S&OP","MRP","Logistics analytics","SAP S/4HANA","Power BI","SQL","Python","Digital twins"],"knowsLanguage":["English","German","Hindi","Gujarati"],"url":"https://saumil4721.github.io/","sameAs":["https://www.linkedin.com/in/saumil-shah-3742b3184/","https://www.xing.com/profile/Saumil_Shah084958"]}</script>
+<meta name="description" content="Saumil Shah, M.Sc. Technical Logistics: supply chain planning, inventory management and logistics analytics with SAP S/4HANA, Power BI and Python. Interactive control room and reports on real and simulated data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE a supply-chain analyst's site: one striking live scene, then reports that read like a planning team's pack
+   IDEA a digital twin (his thesis subject): a whole supply chain on one island at golden hour, every site opens its report
+   PICTURE control room: schematic network (plan above, suppliers → plant → warehouse → customers) + KPI tiles with real mini charts
+   COLOUR one professional dark theme on every section: graphite #0d0f11/#111417, light ink #e8eaed, one amber accent #f2b24c, coral #ef6a45 for issues
+   TYPE Inter Tight 800 display + Inter text
+   LAYOUT hero: name + CV left, supply chain control room right (network + KPI tiles); then report shelf, about, experience, know-how, software, contact */
+:root{color-scheme:dark;--bg:#0d0f11;--ink:#e8eaed;--mut:#9aa1a9;--deep:#1a1e22;--deep2:#08090b;--lime:#f2b24c;--coral:#ef6a45;--line:#262b31;--tint:#14171a;--ok:#f2b24c;--bar:#cfd4d9;--panel:#121417;--edge:#3a4048}
+:root[data-theme=dark],:root[data-theme=light]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+.skip{position:fixed;left:12px;top:-60px;z-index:100;background:var(--lime);color:#111;padding:10px 16px;border-radius:8px;font-weight:600;text-decoration:none}
+.skip:focus{top:12px}
+button,a{touch-action:manipulation}
+#main:focus{outline:none}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.06;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,46px);font-weight:800}
+h3{font-size:19px;font-weight:700}
+p{margin:0 0 12px;max-width:68ch}
+a{color:inherit}
+button{font:inherit;color:inherit}
+.band{padding-block:clamp(44px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;padding:12px max(5vw,16px);color:#fff;background:linear-gradient(rgba(13,15,17,.92),rgba(13,15,17,0))}
+nav b{font-family:"Inter Tight",Inter,sans-serif;font-size:18px;margin-right:auto;display:flex;align-items:center;gap:10px}
+nav .av{width:32px;height:32px;border-radius:50%;object-fit:cover;border:1px solid rgba(255,255,255,.25)}
+nav a{text-decoration:none;font-size:15px;opacity:.9;padding:6px 0}
+nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
+.hero{position:relative;color:#fff;background-color:#0d0f11;background-image:radial-gradient(60% 50% at 70% 45%,rgba(242,178,76,.05),rgba(242,178,76,0) 70%),linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:auto,48px 48px,48px 48px;padding:96px max(3vw,20px) 36px;display:flex;align-items:center}
+.hwrap{width:100%;max-width:1320px;margin:0 auto;display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(22px,3vw,56px);align-items:center}
+.head h1{font-size:clamp(38px,4.6vw,64px);font-weight:800}
+.head .role{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;font-size:clamp(17px,1.6vw,21px);color:var(--lime);margin-top:10px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#aab2ba;margin:0 0 16px}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:#7bd389;box-shadow:0 0 0 4px rgba(123,211,137,.15)}
+.proof{list-style:none;margin:26px 0 0;padding:18px 0 0;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.proof b{display:block;font-family:"Inter Tight",Inter,sans-serif;font-size:19px;color:#fff;font-variant-numeric:tabular-nums}
+.proof span{display:block;font-size:12.5px;color:var(--mut);margin-top:2px;line-height:1.35}
+.ctrl{background:#111417;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.chead{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:2px 4px 10px}
+.chead h2{font-size:18px;font-weight:700;letter-spacing:-.01em;color:#fff;display:flex;align-items:center;gap:8px}
+.chead h2 i{width:7px;height:7px;border-radius:50%;background:var(--lime)}
+.chead p{font-size:13px;color:var(--mut);margin:4px 0 0}
+.ctools{display:flex;gap:6px;flex:none}
+.cbtn{min-height:34px;padding:0 12px;border-radius:8px;border:1px solid #3a4048;background:transparent;color:#e8eaed;font-size:13.5px;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.cbtn:hover{background:rgba(255,255,255,.07)}
+.cbtn[aria-pressed=true]{background:var(--lime);border-color:var(--lime);color:#1a1204}
+.net{position:relative;border:1px solid var(--line);border-radius:12px;background:#0d0f11;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:18px 18px;overflow:hidden}
+.net svg{display:block;width:100%;height:auto}
+.net .lg{position:absolute;right:12px;top:10px;display:flex;gap:14px;font-size:11.5px;color:var(--mut)}
+.net .lg span{display:inline-flex;align-items:center;gap:6px}
+.net .lg i{width:18px;border-top:2px solid #6b737c}
+.net .lg i.d{border-top:2px dashed var(--lime)}
+.nd{cursor:pointer}
+.nd .ring{fill:#15191d;stroke:#3a4048;stroke-width:1.5;transition:fill .25s,stroke .25s}
+.nd .ic{fill:none;stroke:#cfd4d9;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.nd .nm{font:700 14px Inter,system-ui,sans-serif;fill:#e8eaed}
+.nd .kp{font:600 12px Inter,system-ui,sans-serif;fill:var(--lime)}
+.nd .sb{font:500 11px Inter,system-ui,sans-serif;fill:#8e969f}
+.nd:hover .ring{stroke:#8e969f}
+.nd.on .ring{fill:rgba(242,178,76,.16);stroke:var(--lime);stroke-width:2.2}
+.nd.on .ic{stroke:var(--lime)}
+.fl{fill:none;stroke:#4a5159;stroke-width:2}
+.fl.on{stroke:#cfd4d9}
+.pl{fill:none;stroke:rgba(242,178,76,.45);stroke-width:1.4;stroke-dasharray:4 5}
+.pl.on{stroke:var(--lime);stroke-width:2}
+.dot{fill:#e8eaed}
+.tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:10px}
+.kt{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:2px;padding:11px 11px 8px;border-radius:11px;border:1px solid var(--line);background:#15191d;cursor:pointer;min-width:0;transition:border-color .2s,background .2s}
+.kt:hover{border-color:#5a626b}
+.kt[aria-pressed=true]{border-color:var(--lime);background:rgba(242,178,76,.08)}
+.kt .st{font-size:12.5px;font-weight:700;color:var(--lime);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.kt .bd{font-size:10.5px;color:#8e969f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.kt b{font-family:"Inter Tight",Inter,sans-serif;font-size:clamp(17px,1.5vw,21px);font-weight:800;color:#fff;margin-top:4px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.kt .sub{font-size:11.5px;color:#aab2ba;line-height:1.3;min-height:2.6em}
+.kt svg{display:block;width:100%;height:auto;margin-top:4px}
+.mini .t3{font:500 8px Inter,system-ui,sans-serif;fill:#aab2ba}
+.detail{margin-top:10px;border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;align-items:center;min-height:118px}
+.detail.swap{animation:fade .35s ease}
+@keyframes fade{from{opacity:.25}to{opacity:1}}
+.detail small{grid-column:1/-1;font-size:12.5px;font-weight:600;color:var(--lime)}
+.detail h3{font-size:19px;color:#fff;margin:0}
+.detail p{grid-column:1;font-size:14px;color:#cfd4d9;margin:0;max-width:none}
+.detail .bbtn{grid-column:2;grid-row:2/4;display:flex;flex-direction:column;gap:8px;align-self:center}
+.detail .bbtn .btn{min-height:40px;padding:0 14px;font-size:14.5px;justify-content:center;white-space:nowrap}
+.still .dot{display:none}
+@media(max-width:1180px){.head h1{font-size:clamp(34px,4vw,48px)}.proof{grid-template-columns:minmax(0,1fr);gap:10px}.proof b{font-size:17px}.kt b{font-size:17px}.kt .sub{font-size:11px}.kt .st,.kt .bd{white-space:normal;overflow:visible}.kt .st{font-size:11.5px;line-height:1.25}.chead p{display:none}}
+@media(max-width:900px){.hwrap{grid-template-columns:minmax(0,1fr)}.hero{padding-top:110px}.head{max-width:720px}.proof{grid-template-columns:repeat(3,minmax(0,1fr))}.chead p{display:block}}
+@media(max-width:760px){
+.hero{padding:146px 16px 28px}
+.proof{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.ctrl{padding:12px;margin:0 -4px}
+.chead{flex-direction:column}
+.tiles{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(132px,1fr);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}
+.kt{scroll-snap-align:start}
+.detail{grid-template-columns:minmax(0,1fr)}
+.detail .bbtn{grid-column:1;grid-row:auto;flex-direction:row;flex-wrap:wrap}
+.net .lg{position:static;padding:0 12px 10px}
+}
+@media(prefers-reduced-motion:reduce){.detail.swap{animation:none}}
+.head h1{font-size:clamp(36px,4.4vw,62px);font-weight:800}
+.head .role{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;font-size:clamp(17px,1.6vw,21px);color:var(--lime);margin-top:8px}
+.head .cred{font-size:14.5px;color:#aab2ba;margin:8px 0 0}
+.head .value{font-size:clamp(16px,1.35vw,18.5px);color:#e8eaed;margin:10px 0 0;max-width:46ch;text-wrap:balance}
+.hcta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.hcta .btn{min-height:42px;gap:8px;font-size:15px}
+.hcta .fmt{font:600 11px Inter,sans-serif;opacity:.7;letter-spacing:.04em}
+.dlnote{flex-basis:100%;font-size:13px;color:var(--mut)}
+.navcv{border:1px solid rgba(242,178,76,.6);border-radius:8px;padding:5px 10px!important;color:var(--lime)}
+nav.solid{background:rgba(13,15,17,.94);color:#fff;box-shadow:0 1px 0 var(--line)}
+nav{transition:background .25s,color .25s}
+@media(max-width:760px){nav a[href="#software"]{display:none}}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:end;margin-bottom:30px}
+.sec-head p{color:var(--mut);margin:0}
+.shelf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.rcard{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:18px;align-items:start;text-align:left;cursor:pointer;background:var(--tint);border:1px solid var(--line);border-radius:14px;padding:20px;transition:transform .2s,box-shadow .2s}
+.rcard:hover,.rcard:focus-visible{transform:translateY(-3px);box-shadow:0 14px 34px rgba(0,0,0,.45);border-color:var(--ok)}
+.rcard:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.rcard .tag{font-size:13px;font-weight:600;color:var(--ok)}
+.rcard .tag.sim{color:var(--mut)}
+.rcard h3{font-size:22px;margin:6px 0 8px}
+.rcard p{font-size:15px;color:var(--mut);margin-bottom:10px}
+.rcard .inside{font-size:13.5px;color:var(--mut)}
+.rcard .open{display:inline-block;margin-top:10px;font-weight:600;color:var(--ok)}
+.rcard svg{width:150px;height:96px;display:block;overflow:visible}
+.thx{font:10px Inter,system-ui,sans-serif;fill:#9aa1a9}.thv{font:600 12px Inter,system-ui,sans-serif;fill:#e8eaed}
+.about{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.about .big{font-size:clamp(19px,2vw,22px);line-height:1.5}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.facts div{border-top:2px solid var(--edge);padding-top:10px;font-size:14px;color:var(--mut)}
+.facts b{display:block;font-family:"Inter Tight",Inter,sans-serif;font-size:22px;color:var(--ink)}
+.alt{background:#111417}
+#about{background:#111417;border-top:1px solid var(--line)}
+#experience{background:#0d0f11}#reports{background:#111417}#skills{background:#0d0f11}#software{background:#111417}
+.timeline{position:relative;display:grid;gap:16px;padding-left:28px}
+.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:4px;border-radius:2px;background:repeating-linear-gradient(#c9925b 0 14px,transparent 14px 22px)}
+.job{position:relative;display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:18px;padding:14px 18px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.job::before{content:"";position:absolute;left:-27px;top:20px;width:16px;height:16px;border-radius:4px;background:#c9925b}
+.job time{color:var(--mut);font-size:15px;white-space:nowrap}
+.job p{margin:4px 0 0;color:var(--mut);font-size:15px}
+.know{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.kit{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:26px;align-items:start}
+.kit-side{position:sticky;top:0;display:grid;gap:12px}
+.kit-side input{font:16px Inter,sans-serif;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.kcats{display:flex;flex-wrap:wrap;gap:6px}
+.kcats button{min-height:36px;padding:0 12px;border-radius:99px;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-size:14px;font-weight:600;color:var(--mut)}
+.kcats button[aria-selected=true]{background:var(--lime);border-color:var(--lime);color:#1a1204}
+.kdef{background:#1a1e22;border:1px solid var(--edge);color:#fff;border-radius:14px;padding:18px 18px 16px;min-height:150px}
+.kdef b{font-family:"Inter Tight",Inter,sans-serif;font-size:20px;display:block}
+.kdef small{display:block;color:var(--lime);font-size:12.5px;font-weight:600;margin:2px 0 8px}
+.kdef p{font-size:15px;color:#d7dce1;margin:0 0 10px}
+.kdef button{border:0;background:var(--lime);color:#2a1404;font-weight:600;border-radius:8px;min-height:36px;padding:0 12px;cursor:pointer}
+.kcount{font-size:14px;color:var(--mut);margin-bottom:12px}
+.cloud{display:flex;flex-wrap:wrap;gap:8px}
+.cloud .grp{width:100%;font-family:"Inter Tight",Inter,sans-serif;font-weight:700;font-size:16px;margin:12px 0 2px}
+.cloud .grp:first-child{margin-top:0}
+.term{min-height:38px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:14.5px;font-weight:500;cursor:pointer;display:inline-flex;align-items:center;gap:7px;transition:transform .12s,border-color .12s,background .12s}
+.term:hover{border-color:var(--ok)}
+.skcards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.skcard{display:flex;flex-direction:column;align-items:flex-start;gap:10px;text-align:left;padding:22px;border-radius:14px;border:1px solid var(--line);background:var(--tint);color:var(--ink);cursor:pointer;min-height:190px;transition:border-color .2s,background .2s}
+.skcard:hover{border-color:var(--lime);background:#181b1f}
+.skn{font-family:"Inter Tight",Inter,sans-serif;font-size:22px;font-weight:800;color:#fff}
+.skt{font-size:14.5px;color:#aab2ba;line-height:1.45}
+.skf{margin-top:auto;font-size:14px;font-weight:600;color:var(--lime)}
+@media(max-width:960px){.skcards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.skcards{grid-template-columns:minmax(0,1fr)}.skcard{min-height:0}}
+.skd{font-size:16px;color:#e8eaed;margin:0 0 16px}
+.skgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px 22px}
+.skg h3{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--mut);margin:0 0 8px}
+.skc{display:flex;flex-wrap:wrap;gap:6px}
+.skc .term{min-height:34px;padding:0 12px;font-size:14px}
+.skdef{margin-top:18px;padding:12px 14px;border-left:3px solid var(--lime);background:rgba(255,255,255,.03);border-radius:0 8px 8px 0;min-height:52px}
+.skdef b{color:#fff}.skdef p{margin:4px 0 0;font-size:14.5px;color:#cfd4d9}.skdef .hint{font-size:14px;color:var(--mut)}
+.skdef .lnk{margin-top:8px;background:none;border:0;padding:6px 0;color:var(--lime);font-size:14px;font-weight:600;cursor:pointer;text-decoration:underline}
+.skdef .skat{color:var(--lime);font-size:14px;margin-top:6px}
+.skw{margin:16px 0 0;font-size:14px;color:var(--mut)}.skw b{color:#cfd4d9}
+.term.used::before,.used-dot{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--coral)}
+.term[aria-pressed=true]{background:var(--lime);color:#1a1204;border-color:var(--lime)}
+.k{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:18px}
+.k h3{margin-bottom:8px}.k ul{margin:0;padding-left:18px;font-size:15px}
+.soft{display:grid;grid-template-columns:repeat(auto-fit,minmax(11.5em,1fr));gap:14px;perspective:900px}
+.certs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.cert{background:var(--tint);border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.cert.main{grid-column:span 2;border-color:rgba(242,178,76,.45)}
+.cert .ct{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:var(--mut)}
+.cert .tg{color:var(--lime);font-weight:600;letter-spacing:.03em;text-transform:uppercase;font-size:11.5px}
+.cert time{font-variant-numeric:tabular-nums}
+.cert h3{font-family:"Inter Tight",Inter,sans-serif;font-size:17px;line-height:1.3;color:#fff;margin:4px 0 0}
+.cert .org{font-size:14px;color:#cfd4d9;margin:0}
+.cert .nt{font-size:13.5px;color:var(--mut);margin:0}
+.cert a{margin-top:auto;padding-top:8px;font-size:14px;color:var(--lime)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tile{border-radius:12px;padding:16px;background:#1a1e22;border:1px solid var(--line);color:#fff;transition:transform .25s;min-height:118px;display:flex;flex-direction:column;justify-content:space-between}
+.tile:hover{transform:rotateX(8deg) rotateY(-10deg) translateZ(14px)}
+.tile:hover{border-color:var(--lime)}
+.tile b{font-family:"Inter Tight",Inter,sans-serif;font-size:19px}
+.tile span{font-size:13.5px;color:#aab2ba}
+.meter{height:6px;background:#ffffff26;border-radius:3px;margin-top:10px;overflow:hidden}.meter i{display:block;height:100%;background:var(--lime)}
+footer{background:var(--deep2);color:#fff}
+footer .grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:end}
+footer p{color:var(--lime)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;background:var(--lime);color:#1a1204;text-decoration:none;border:0;font:600 16px Inter,system-ui,sans-serif;cursor:pointer}
+.btn.o{background:transparent;color:#fff;border:1px solid #4a5159}
+.btn.dark{background:var(--lime);color:#1a1204}
+.btn.s{min-height:36px;padding:0 12px;font-size:14px;background:#262c32;color:#fff}
+.fine{font-size:12px;line-height:1.5;color:#9aa1a9;margin:48px 0 0;max-width:none}
+.reach{display:grid;gap:10px}
+.reach a{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;color:#fff;text-decoration:none;font-size:clamp(17px,1.8vw,20px);font-weight:600;padding:10px 0;border-bottom:1px solid #ffffff26;overflow-wrap:anywhere}
+.reach a span{font-size:13px;font-weight:500;color:var(--lime);min-width:5.5em}
+.reach a:hover,.reach a:focus-visible{color:var(--lime)}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+/* report viewer */
+.modal{position:fixed;inset:0;z-index:50;display:none;overscroll-behavior:contain;background:rgba(5,6,7,.82);padding:clamp(0px,2vw,24px)}
+.modal.on{display:flex}
+.sheet{margin:auto;width:min(1180px,100%);height:min(100%,960px);background:var(--panel);color:var(--ink);border-radius:clamp(0px,1.5vw,16px);display:grid;grid-template-rows:auto auto minmax(0,1fr);overflow:hidden;box-shadow:0 30px 80px #0008}
+.sh{display:flex;gap:16px;align-items:start;justify-content:space-between;padding:18px clamp(16px,3vw,28px) 10px;border-bottom:1px solid var(--line)}
+.sh .tag{font-size:13px;font-weight:600;color:var(--ok)}.sh .tag.sim{color:var(--mut)}
+.sh h2{font-size:clamp(22px,2.6vw,30px);margin-top:4px}
+.x{flex:none;width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--tint);cursor:pointer;font-size:22px;line-height:1}
+.tabs{display:flex;gap:4px;padding:0 clamp(16px,3vw,28px);border-bottom:1px solid var(--line);overflow-x:auto}
+.tabs button{border:0;background:none;padding:12px 14px;min-height:44px;cursor:pointer;font-weight:600;color:var(--mut);border-bottom:3px solid transparent;white-space:nowrap}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--coral)}
+.body{overflow:auto;padding:22px clamp(16px,3vw,28px) 32px}
+.finding{font-size:clamp(17px,1.8vw,20px);max-width:80ch;margin-bottom:18px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:14px;margin-bottom:22px}
+.kpis div{border-top:2px solid var(--edge);padding-top:8px;font-size:13.5px;color:var(--mut)}
+.kpis div.bad{border-color:var(--coral)}.kpis div.good{border-color:var(--ok)}
+.kpis b{display:block;font-family:"Inter Tight",Inter,sans-serif;font-size:clamp(22px,2.4vw,28px);color:var(--ink);white-space:nowrap}
+.charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.ch{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--bg)}
+.ch.wide{grid-column:1/-1}
+.gx{border:1px solid var(--line);border-radius:14px;background:var(--bg);padding:16px;margin-bottom:8px}
+.gxh h3{font-size:18px;margin:0}.gxh p{font-size:13.5px;color:var(--mut);margin:4px 0 12px;max-width:none}
+.gpg{display:flex;flex-wrap:wrap;gap:6px;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:12px}
+.gpg button{min-height:36px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--tint);color:var(--ink);font-weight:600;font-size:14px;cursor:pointer}
+.gpg button[aria-selected=true]{background:var(--lime);border-color:var(--lime);color:#1a1204}
+.gtool{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-bottom:12px}
+.gseg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.gseg button{min-height:34px;padding:0 12px;border:0;border-right:1px solid var(--line);background:transparent;color:var(--ink);font-size:13.5px;cursor:pointer}
+.gseg button:last-child{border-right:0}.gseg button[aria-pressed=true]{background:rgba(242,178,76,.18);color:var(--lime);font-weight:600}
+.gsel{font-size:13.5px;color:var(--mut);display:inline-flex;align-items:center;gap:8px}
+.gsel select{min-height:34px;border-radius:8px;border:1px solid var(--line);background:var(--tint);color:var(--ink);padding:0 10px;font-size:14px}
+.ghint{font-size:12.5px;color:var(--mut);margin:6px 0 0}
+.gkp{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:12px}
+.gk{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--tint)}
+.gk b{display:block;font-family:"Inter Tight",Inter,sans-serif;font-size:22px;color:#fff;font-variant-numeric:tabular-nums}
+.gk span{font-size:12.5px;color:var(--mut)}.gk.m{border-color:rgba(242,178,76,.5)}.gk.off{opacity:.4}.gk.up b{color:#7bd389}.gk.dn b{color:#ef6a45}
+.ggrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.gc{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--tint);min-width:0}
+.gc.w2{grid-column:span 2}.gc.w3{grid-column:1/-1}
+.gc h4{font-size:14px;margin:0 0 8px;color:#fff}.gc h4 small{font-weight:400;color:var(--mut);font-size:12px;margin-left:6px}
+.gsv{display:block;width:100%;height:auto}.gax{font:11px Inter,system-ui,sans-serif;fill:#8e969f}
+.gleg{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--mut);margin-top:4px}.gleg i,.glg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.ghb{display:grid;gap:4px}
+.ghr{display:grid;grid-template-columns:62px minmax(0,1fr) 46px;align-items:center;gap:8px;min-height:26px;padding:0 4px;border:0;border-radius:6px;background:none;color:var(--ink);font-size:12.5px;cursor:pointer;text-align:left}
+.ghr:hover{background:rgba(255,255,255,.05)}.ghr[aria-pressed=true]{background:rgba(242,178,76,.14)}
+.ghr .gt{height:12px;background:rgba(255,255,255,.05);border-radius:3px;overflow:hidden}.ghr .gt i{display:block;height:100%;background:#4f8fd8;border-radius:3px}
+.ghr[aria-pressed=true] .gt i{background:var(--lime)}.ghr .gv{text-align:right;color:var(--mut);font-variant-numeric:tabular-nums}
+.gdn{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.glg{display:grid;gap:2px;flex:1;min-width:150px}
+.glg button{display:flex;align-items:center;min-height:28px;padding:0 6px;border:0;border-radius:6px;background:none;color:var(--ink);font-size:13px;cursor:pointer;text-align:left}
+.glg button span{margin-left:auto;color:var(--mut);font-variant-numeric:tabular-nums}.glg button:hover{background:rgba(255,255,255,.05)}.glg button[aria-pressed=true]{background:rgba(242,178,76,.14)}
+.gtb{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+.gtb th,.gtb td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+.gtb th:first-child{text-align:left}.gtb thead th{color:var(--mut);font-weight:600;font-size:12px}.gtb tbody th{font-weight:600}
+.gtb tr.on th,.gtb tr.on td{background:rgba(242,178,76,.12)}
+.gscr{overflow-x:auto}
+.gva td:last-child{display:flex;align-items:center;gap:8px;justify-content:flex-end}
+.vb{position:relative;width:120px;height:12px;background:rgba(255,255,255,.04);border-radius:2px}.vb::after{content:"";position:absolute;left:50%;top:-2px;bottom:-2px;border-left:1px solid #5a626b}
+.vb i{position:absolute;top:0;bottom:0}.vb i.n{background:#ef6a45}.vb i.p{background:#7bd389}
+.gva em{font-style:normal;width:56px}.gva em.up{color:#7bd389}.gva em.dn{color:#ef6a45}
+.gclr{margin-top:10px;min-height:34px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:none;color:var(--lime);font-size:13.5px;cursor:pointer}
+@media(max-width:820px){.gkp{grid-template-columns:repeat(2,minmax(0,1fr))}.gk b{font-size:19px}.ggrid{grid-template-columns:minmax(0,1fr)}.gc.w2{grid-column:auto}.vb{width:70px}}
+.prs{display:grid;gap:12px}
+.pleg{display:flex;gap:14px;font-size:12.5px;color:var(--mut)}.pleg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.pr .pl{font-size:13.5px;color:var(--ink);margin-bottom:4px;display:flex;justify-content:space-between;gap:8px}.pr .pl em{font-style:normal;font-size:12px;color:var(--mut)}
+.pb{display:grid;grid-template-columns:minmax(0,1fr) 72px;align-items:center;gap:8px;margin-top:3px}
+.pb .t{height:12px;background:rgba(255,255,255,.05);border-radius:3px;overflow:hidden}.pb .t i{display:block;height:100%;border-radius:3px}
+.pb b{font-size:13px;font-weight:600;text-align:right;font-variant-numeric:tabular-nums;color:var(--ink)}
+.nfig{width:100%;max-width:640px;height:auto;display:block;margin:0 auto}.nf{font:11.5px Inter,system-ui,sans-serif;fill:#aab2ba}.nf.b{font-weight:700;fill:#e8eaed;font-size:13px}
+.ch h3{font-size:16px}.ch .note{font-size:13px;color:var(--mut);margin:6px 0 0}
+.lg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mut);margin:6px 0 4px}
+.lg button{border:0;background:none;padding:2px 0;cursor:pointer;color:var(--mut);font-size:13px}
+.lg button.off{opacity:.35;text-decoration:line-through}
+.lg i{display:inline-block;width:14px;height:4px;border-radius:2px;vertical-align:middle;margin-right:6px}
+.fig{position:relative;height:280px}.fig svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fig svg text{font:12px Inter,sans-serif;fill:var(--mut)}
+.tt{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:12.5px;padding:6px 9px;border-radius:7px;white-space:nowrap;opacity:0;transform:translate(-50%,-115%);z-index:2}
+.rows{display:grid;gap:8px;margin-top:8px}
+.row{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) auto;gap:10px;align-items:center;font-size:13.5px}
+.row .t{position:relative;height:12px;background:var(--line);border-radius:3px}
+.row .t i{position:absolute;left:0;top:0;bottom:0;background:var(--bar);border-radius:3px}
+.row .t i.c{background:var(--coral)}
+.row .t i.p{background:transparent;border:2px solid var(--mut);border-radius:3px}
+.row em{font-style:normal;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.dt{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.dt select,.dt input{font:16px Inter,sans-serif;min-height:40px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.dt input{flex:1 1 200px}
+.dt .cnt{font-size:13.5px;color:var(--mut)}
+.tbl{overflow:auto;max-height:520px;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:8px 12px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+th{position:sticky;top:0;background:var(--tint);cursor:pointer;font-weight:600;user-select:none}
+th[aria-sort=ascending]::after{content:" ↑"}th[aria-sort=descending]::after{content:" ↓"}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.method ol{padding-left:20px;max-width:80ch}.method li{margin-bottom:8px}
+.method .src{font-size:14px;color:var(--mut);border-left:3px solid var(--line);padding-left:12px;margin-top:16px}
+.x960{}
+@media(max-width:960px){.certs{grid-template-columns:repeat(2,minmax(0,1fr))}.kit{grid-template-columns:minmax(0,1fr)}.kit-side{position:static}.know{grid-template-columns:repeat(2,minmax(0,1fr))}.about,.sec-head,footer .grid,.shelf,.charts{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){html{scroll-padding-top:124px}nav{gap:2px 14px;padding-block:10px}nav a{padding:5px 0}.certs{grid-template-columns:minmax(0,1fr)}.cert.main{grid-column:auto}nav b{width:100%}nav a{font-size:14px}.know{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr);gap:2px}.rcard{grid-template-columns:minmax(0,1fr)}.rcard svg{display:none}.row{grid-template-columns:minmax(0,8.5em) minmax(0,1fr) auto}.pin{padding:5px 8px}.pin span{display:none}}
+.x{}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile,.rcard{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav><b><img class="av" src="me_head.webp?v=2" alt="Saumil Shah" width="32" height="32">Saumil Shah</b><a href="#about">About</a><a href="#experience">Experience</a><a href="#reports">Projects</a><a href="#skills">Skills</a><a href="#certs">Certificates</a><a href="#contact">Contact</a><a class="navcv" href="Saumil_Shah_CV.pdf" download="Saumil_Shah_CV.pdf">CV ↓</a></nav>
+
+<main id="main" tabindex="-1">
+<header class="hero" id="hero">
+<div class="hwrap">
+<div class="head" id="nameBlock">
+<p class="eyebrow"><i aria-hidden="true"></i>Open to supply chain roles in Germany</p>
+<h1>Saumil Shah</h1>
+<div class="role">Supply chain planning · inventory · logistics analytics</div>
+<p class="value">I turn SAP and operations data into planning decisions.</p>
+<p class="cred">M.Sc. Technical Logistics · SAP S/4HANA · Power BI · Python · Mülheim an der Ruhr</p>
+<ul class="proof" aria-label="Background">
+<li><b>M.Sc.</b><span>Technical Logistics, University of Duisburg-Essen</span></li>
+<li><b>5 roles</b><span>procurement, inventory planning, warehousing and last mile</span></li>
+<li><b>SAP S/4HANA</b><span>TS410 certificate, grade 1.7</span></li>
+</ul>
+</div>
+<section class="ctrl" id="ctrl" aria-labelledby="ctrlT">
+<div class="chead"><div><h2 id="ctrlT"><i aria-hidden="true"></i>Supply chain control room</h2><p>My work across one supply chain, from demand planning to the customer. Select a function to see the result.</p></div>
+</div>
+<div class="net"><svg id="netSvg" aria-hidden="true"></svg><div class="lg" aria-hidden="true"><span><i></i>material flow</span><span><i class="d"></i>planning &amp; data</span></div></div>
+<div class="tiles" id="tiles" role="group" aria-label="Supply chain functions"></div>
+<div class="detail" id="detail" aria-live="polite"><small id="dStage"></small><h3 id="dTitle"></h3><p id="dText"></p><div class="bbtn"><button class="btn" id="dMain" type="button"></button><button class="btn o" id="dSec" type="button"></button></div></div>
+</section>
+</div>
+</header>
+
+
+
+<section class="band" id="about"><div class="wrap about">
+<div><h2>About me</h2>
+<p class="big" style="margin-top:18px">I've worked across the whole chain: planning and buying at KCM Technologies in India, SAP inventory planning at Gerresheimer, the warehouse floor at Amazon and GXO, and the last mile at Flink.</p>
+<p>So I know what a reorder point looks like in SAP and what it feels like on the floor when it's wrong. My master's thesis built a digital twin of an SME warehouse to test digital processes before changing the real one. In my own projects I take a real supply chain problem from raw data to a report a manager can act on.</p></div>
+<div class="facts">
+<div><b>M.Sc.</b>Technical Logistics, UDE</div>
+<div><b>−15%</b>stock-outs at Gerresheimer (SAP S/4HANA)</div>
+<div><b>8 KPIs</b>monitored at Flink</div>
+<div><b>1,000+</b>packages per shift at Amazon CGN9</div>
+<div><b>4 languages</b>English C1, German B1, Hindi, Gujarati</div>
+<div><b>Thesis</b>digital twins in smart warehousing</div>
+</div>
+</div></section>
+
+<section class="band alt" id="experience"><div class="wrap">
+<div class="sec-head"><h2>Experience</h2><p>Procurement, inventory planning, warehouse operations and the last mile.</p></div>
+<div class="timeline">
+<div class="job"><time>since 07.2026</time><div><h3>Working Student, Warehouse Logistics · GXO Logistics, Dorsten</h3><p>Picking, labelling and packing apparel orders, unloading inbound containers and keeping stock data accurate with WMS scanning and quality standards in a fashion distribution warehouse.</p></div></div>
+<div class="job"><time>04.2025 – 06.2026</time><div><h3>Working Student, Last Mile Logistics · Flink, Düsseldorf</h3><p>Tracked 8 delivery KPIs, found performance gaps and supported process improvements.</p></div></div>
+<div class="job"><time>11.2024 – 01.2025</time><div><h3>Logistics Associate · Amazon CGN9, Dormagen</h3><p>Scanning, sorting and truck loading and unloading in a high-volume fulfilment centre, 1,000+ packages per shift.</p></div></div>
+<div class="job"><time>06.2024 – 10.2024</time><div><h3>Supply Chain Management Intern · Gerresheimer, Pfreimd</h3><p>Recalculated reorder points and safety stocks in SAP S/4HANA (stock-outs −15%). BI dashboards from SAP and MES data; daily production KPI reports for management.</p></div></div>
+<div class="job"><time>09.2020 – 09.2022</time><div><h3>Junior Supply Chain Coordinator · KCM Technologies, India</h3><p>Procurement, inventory and supplier coordination.</p></div></div>
+<div class="job"><time>Education</time><div><h3>M.Sc. Technical Logistics · University of Duisburg-Essen</h3><p>Thesis: enhancing smart warehousing and supply chain efficiency through digitalisation and digital twins.</p></div></div>
+</div>
+</div></section>
+
+<section class="band" id="reports"><div class="wrap">
+<div class="sec-head"><h2>Projects &amp; reports</h2><p>Work, academic and portfolio projects across planning, procurement, production, warehousing and distribution. Open a project for the problem, approach, results and method.</p></div>
+<div class="shelf" id="shelf"></div>
+</div></section>
+
+<section class="band" id="skills"><div class="wrap">
+<div class="sec-head"><h2>Skills</h2><p>Four areas I work in. Open an area to see my core skills in it and where I used them.</p></div>
+<div class="skcards" id="skCards"></div>
+</div></section>
+
+<section class="band" id="software"><div class="wrap">
+<div class="sec-head"><h2>Software</h2><p>The bar shows how much I've used each tool in work and projects.</p></div>
+<div class="soft" id="soft"></div>
+</div></section>
+
+<section class="band alt" id="certs"><div class="wrap">
+<div class="sec-head"><h2>Certifications</h2><p>SAP, analytics and logistics training, listed with the issuer and the date on each certificate.</p></div>
+<ul class="certs"><li class="cert main"><div class="ct"><span class="tg">Freight forwarding</span><time>Nov 2025</time></div><h3>CargoWise Certified Operator (Forwarding)</h3><p class="org">WiseTech Academy</p><p class="nt">Certificate no. 137760 · valid until Nov 2027 · forwarding operations in CargoWise</p></li><li class="cert main"><div class="ct"><span class="tg">SAP</span><time>Sep 2023</time></div><h3>Enterprise Resource Planning with SAP S/4HANA (TS410)</h3><p class="org">TH Brandenburg (Brandenburg University of Applied Sciences)</p><p class="nt">Grade 1.7 · 6 ECTS · case studies in a live SAP system: procurement, inventory, warehouse, production, sales</p><a href="https://e-zertifikat.th-brandenburg.de/" target="_blank" rel="noopener">Verify online (code seapu-kogok-yfzos-myfxi-behio)<span class="sr"> (opens in a new tab)</span></a></li><li class="cert"><div class="ct"><span class="tg">Analytics</span><time>Feb 2024</time></div><h3>Data Analytics and Visualization Job Simulation</h3><p class="org">Forage</p><p class="nt">Data cleaning and modelling, visualisation and storytelling, client presentation</p></li><li class="cert"><div class="ct"><span class="tg">Analytics</span><time>Aug 2024</time></div><h3>Power BI Essential Training</h3><p class="org">LinkedIn Learning</p><p class="nt">Data analysis, business intelligence, Power BI</p></li><li class="cert"><div class="ct"><span class="tg">Analytics</span><time>May 2025</time></div><h3>SQL Essential Training</h3><p class="org">LinkedIn Learning</p><p class="nt">SQL</p></li><li class="cert"><div class="ct"><span class="tg">Analytics</span><time>Feb 2024</time></div><h3>Excel: Advanced Formulas and Functions</h3><p class="org">LinkedIn Learning</p><p class="nt">Advanced Excel formulas and functions</p></li><li class="cert"><div class="ct"><span class="tg">Process</span><time>Sep 2024</time></div><h3>Six Sigma: White Belt</h3><p class="org">LinkedIn Learning</p><p class="nt">Six Sigma basics</p></li><li class="cert"><div class="ct"><span class="tg">Logistics</span><time>Sep 2024</time></div><h3>Managing Logistics · Understanding Logistics</h3><p class="org">LinkedIn Learning</p><p class="nt">Two courses on logistics management</p></li></ul>
+</div></section>
+
+</main>
+<footer class="band" id="contact"><div class="wrap grid">
+<div><h2>Let's talk about your supply chain.</h2><p style="margin-top:14px">Looking for roles in supply chain planning, inventory management and logistics analytics in Germany. Happy to walk through any project. Code and Power BI files are available for my portfolio projects.</p></div>
+<div class="reach"><a href="mailto:saumilshah2412@gmail.com"><span>Email</span>saumilshah2412@gmail.com</a><a href="tel:+4917677884901"><span>Mobile</span>+49 176 77884901</a><a href="https://www.linkedin.com/in/saumil-shah-3742b3184/"><span>LinkedIn</span>linkedin.com/in/saumil-shah-3742b3184</a></div>
+
+</div><div class="wrap"></div></footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="sheet">
+<div class="sh"><div><div class="tag" id="mtag"></div><h2 id="mt"></h2></div><button class="x" id="mx" type="button" aria-label="Close report">×</button></div>
+<div class="tabs" role="tablist" id="mtabs"><button role="tab" data-t="r" aria-selected="true">Report</button><button role="tab" data-t="d" aria-selected="false">Data</button><button role="tab" data-t="m" aria-selected="false">Method</button></div>
+<div class="body" id="mbody"></div>
+</div></div>
+
+<script>
+{
+const D={"mrp_kpi":[["Avg inventory value (EUR)",1035036.1138,1109967.5281,null],["Avg order-to-ship time (workdays)",1.799,0.3204,null],["Avg supplier delay vs planned (days)",1.4746,-1.8356,null],["Avg walking distance per pick, one way (m)",56.1183,31.3534,null],["Customer OTIF (order lines)",0.8943,0.9809,0.8302],["Days of inventory (workdays)",28.4503,30.5117,null],["Excess stock > 26 weeks cover (EUR)",364386.0535,269751.6767,null],["Order lines shipped late",4583.0,852.0,null],["Overtime cost (EUR)",6156.0,0.0,null],["Overtime shifts",36.0,0.0,45.0],["Pick lines per picker hour",17.0704,23.3986,null],["Stock available at order entry",0.8643,0.9719,null],["Supplier OTIF (PO lines, +2 days tolerance)",0.6921,0.8764,null]],"mrp_root":[["Reorder point too low for current demand",3678],["Planned lead time too short (outdated)",2457],["Duplicate material (stock split)",835],["Safety stock = 0 in master data",662],["Planned delivery time missing in master data",271],["Unreliable supplier (late / partial)",90]],"mrp_vendors":[["100001","Baltic W\u00e4lzlager Sp. z o.o.","PL",11.0,10.6,-3.7,84.5,129,0.21],["100002","Lippe Dichtungstechnik GmbH","DE",11.2,10.6,-5.5,88.9,198,0.16],["100003","Brenner Verbindungstechnik GmbH","DE",5.6,8.4,50.1,48.9,182,0.22],["100004","Brandt Hydraulik S.r.l.","IT",13.9,21.4,54.1,11.2,152,0.14],["100005","Linde Pneumatik Pvt. Ltd.","IN",42.7,48.0,12.3,29.0,100,0.1],["100006","Alpen Antriebstechnik GmbH","DE",11.3,14.4,27.5,43.4,122,0.15],["100007","Vogel Elektrotechnik GmbH","DE",4.8,5.6,16.4,75.8,153,0.2],["100008","Brandt Werkzeuge GmbH","DE",7.8,10.8,38.6,40.5,116,0.14],["100009","Vogel Arbeitsschutz GmbH","DE",7.2,9.9,37.2,54.5,101,0.18],["100010","Vistula Schmierstoffe GmbH","DE",5.6,7.2,29.5,72.1,61,0.14],["100011","Baltic W\u00e4lzlager B.V.","NL",7.0,7.6,8.3,78.6,210,0.21],["100012","Rhein Dichtungstechnik Sp. z o.o.","PL",11.2,11.5,2.3,80.3,183,0.12],["100013","Adria Verbindungstechnik GmbH","DE",6.2,5.5,-10.1,95.3,170,0.18],["100014","Ruhr Hydraulik B.V.","NL",14.8,15.8,6.6,49.4,85,0.47],["100015","Baltic Pneumatik GmbH","DE",8.2,8.0,-2.3,84.5,84,0.18],["100016","Saar Antriebstechnik GmbH","DE",11.2,11.0,-1.5,81.4,129,0.14],["100017","Saar Elektrotechnik Pvt. Ltd.","IN",40.6,43.7,7.8,55.3,190,0.15],["100018","Main Werkzeuge S.r.l.","IT",10.5,13.9,32.7,43.8,80,0.12],["100019","Delta Arbeitsschutz B.V.","NL",7.4,7.8,5.7,85.4,178,0.17],["100020","Sauer Schmierstoffe GmbH","DE",7.9,7.5,-4.8,85.1,94,0.22],["100021","Brandt W\u00e4lzlager GmbH","DE",5.7,5.5,-1.9,90.0,150,0.2],["100022","Vogel Dichtungstechnik GmbH","DE",5.6,6.1,10.3,84.7,216,0.15],["100023","Vistula Verbindungstechnik GmbH","DE",7.4,7.3,-1.1,88.5,296,0.17],["100024","Vistula Hydraulik Co., Ltd.","CN",54.0,74.1,37.1,1.0,99,0.1],["100025","Elbe Pneumatik GmbH","DE",11.2,12.2,9.4,71.7,60,0.16],["100026","Delta Antriebstechnik GmbH","DE",5.5,5.7,3.3,85.7,133,0.21],["100027","Rhein Elektrotechnik s.r.o.","CZ",11.0,10.3,-6.4,66.7,132,0.48],["100028","Linde Werkzeuge GmbH","DE",8.7,7.7,-11.1,89.4,94,0.2],["100029","Weser Arbeitsschutz GmbH","DE",5.8,5.7,-1.5,90.6,192,0.19],["100030","Sauer Schmierstoffe GmbH","DE",9.9,10.1,2.6,61.7,81,0.44],["100031","Brenner W\u00e4lzlager GmbH","DE",10.9,11.0,0.3,88.1,67,0.11],["100032","Mosel Dichtungstechnik GmbH","DE",7.5,11.5,53.5,24.6,118,0.13],["100033","Baltic Verbindungstechnik Co., Ltd.","CN",57.0,60.1,5.5,36.3,124,0.11],["100034","Ruhr Hydraulik GmbH","DE",5.9,5.1,-13.3,92.4,79,0.23],["100035","Brandt Pneumatik S.r.l.","IT",22.0,20.1,-9.0,92.8,69,0.1]],"mrp_otif":[["2024-01",99.4],["2024-02",95.8],["2024-03",93.3],["2024-04",91.9],["2024-05",93.6],["2024-06",92.6],["2024-07",91.0],["2024-08",93.1],["2024-09",90.1],["2024-10",89.9],["2024-11",84.2],["2024-12",89.7],["2025-01",92.0],["2025-02",90.5],["2025-03",89.5],["2025-04",90.5],["2025-05",89.9],["2025-06",92.5],["2025-07",94.6],["2025-08",97.5],["2025-09",99.1],["2025-10",99.5],["2025-11",98.6],["2025-12",99.0]],"mrp_otif_nc":[["2025-07",89.6],["2025-08",91.5],["2025-09",89.7],["2025-10",89.4],["2025-11",62.6],["2025-12",78.9]],"mrp_picks":[["2024-01",17.7],["2024-02",17.9],["2024-03",17.9],["2024-04",17.1],["2024-05",17.1],["2024-06",18.2],["2024-07",17.2],["2024-08",16.6],["2024-09",17.8],["2024-10",17.2],["2024-11",16.7],["2024-12",16.9],["2025-01",17.3],["2025-02",18.1],["2025-03",18.3],["2025-04",18.0],["2025-05",18.4],["2025-06",18.1],["2025-07",21.5],["2025-08",23.2],["2025-09",25.1],["2025-10",22.7],["2025-11",24.1],["2025-12",24.0]],"mrp_ot":[["2024-01",0],["2024-02",0],["2024-03",1],["2024-04",8],["2024-05",3],["2024-06",1],["2024-07",2],["2024-08",0],["2024-09",0],["2024-10",10],["2024-11",18],["2024-12",6],["2025-01",0],["2025-02",1],["2025-03",0],["2025-04",0],["2025-05",2],["2025-06",4],["2025-07",0],["2025-08",0],["2025-09",0],["2025-10",0],["2025-11",0],["2025-12",0]],"mrp_dq":{"Safety stock = 0":77,"Planned delivery time missing (PLIFZ = 0)":46,"Probable duplicate":18},"del_month":[["2017-01",750,2.9,4.2,10.7,39.0],["2017-02",1653,3.0,4.2,11.0,30.2],["2017-03",2546,4.6,4.19,10.1,22.6],["2017-04",2303,6.6,4.14,12.8,25.5],["2017-05",3545,3.0,4.24,9.8,23.3],["2017-06",3135,3.0,4.22,10.8,23.4],["2017-07",3872,2.8,4.26,10.2,23.0],["2017-08",4193,2.9,4.31,9.8,22.6],["2017-09",4150,4.4,4.27,10.3,22.1],["2017-10",4478,4.2,4.21,10.3,22.4],["2017-11",7288,12.4,3.99,12.7,22.3],["2017-12",5513,7.5,4.09,13.1,27.4],["2018-01",7069,5.7,4.11,11.8,25.6],["2018-02",6555,14.1,3.88,14.3,24.3],["2018-03",7003,19.0,3.81,13.4,21.3],["2018-04",6798,4.5,4.21,9.3,23.4],["2018-05",6749,6.6,4.24,9.2,21.5],["2018-06",6096,1.2,4.31,8.0,27.3],["2018-07",6156,3.4,4.32,7.5,19.3],["2018-08",6351,6.2,4.31,7.0,13.4]],"del_states":[["AL",396,21.5,22.3,18.1,3.85],["MA",713,17.5,19.2,15.7,3.83],["SE",332,15.4,17.9,14.2,3.9],["PI",475,13.9,16.3,13.5,3.99],["CE",1273,13.8,18.2,14.8,3.94],["RR",40,12.5,25.1,22.9,3.9],["BA",3253,12.2,16.9,13.8,3.93],["RJ",12310,12.1,12.0,8.4,3.97],["PA",942,11.3,21.1,17.3,3.91],["ES",1992,10.7,13.6,10.0,4.08],["PB",516,10.5,18.2,14.1,4.07],["TO",274,9.9,15.9,13.1,4.15],["MS",701,9.7,13.9,11.1,4.16],["PE",1587,9.6,15.7,12.9,4.08],["RN",470,9.4,16.0,13.1,4.14],["SC",3537,8.2,13.0,9.7,4.13],["GO",1950,6.6,14.0,11.0,4.1],["RS",5327,6.1,13.2,10.0,4.19],["MT",885,6.0,16.1,13.2,4.15],["DF",2074,5.7,11.4,8.1,4.14],["MG",11319,4.6,10.3,7.2,4.19],["SP",40399,4.5,7.2,4.4,4.25],["PR",4903,4.1,10.4,7.2,4.24],["AC",80,3.7,18.4,15.1,4.09],["AP",67,3.0,24.4,21.0,4.24],["RO",243,2.9,17.6,15.1,4.17],["AM",145,2.8,25.9,23.0,4.24]],"del_summary":{"delivered":96203,"on_time_rate":0.932112304190098,"late_orders":6531,"late_cause":{"Long carrier transit":4616,"Seller handed over late":1811,"Promise too tight for route":104},"review_on_time":4.291361111734057,"review_late":2.27195045468799,"bad_review_on_time":0.09211500078491175,"bad_review_late":0.623549702100972,"seller_handover_on_time":0.9106879274859151,"late_rate_if_seller_late":0.21077746741154557,"late_rate_if_seller_ok":0.05386371418787805,"median_days_total":10.21,"median_days_promised":23.22},"del_promise":[[0.8,52777,18.5,14.06,22.8,8.75],[0.85,52777,20.2,11.04,22.8,8.75],[0.9,52777,22.7,7.95,22.8,8.75],[0.95,52777,26.7,4.68,22.8,8.75]],"del_reviews":[[1,5850,3424],[1,7,1],[2,2358,552],[2,25,5],[3,7204,690],[3,1,0],[3,22,1],[4,18167,650],[4,1,0],[4,53,0],[5,55494,1055]],"sop_summary":{"surge_bands":{"< 0.95 (quiet)":{"weeks":17,"orders":19096,"late_rate":0.053,"handover_days":2.81,"transit_days":9.15},"0.95-1.10 (normal)":{"weeks":19,"orders":24299,"late_rate":0.066,"handover_days":2.58,"transit_days":9.24},"1.10-1.30 (busy)":{"weeks":22,"orders":29865,"late_rate":0.076,"handover_days":2.82,"transit_days":9.84},"> 1.30 (surge)":{"weeks":5,"orders":10543,"late_rate":0.114,"handover_days":3.02,"transit_days":8.94}},"top_surge_weeks":[{"week":"2017-11-20/2017-11-26","orders":2915,"surge_index":2.81,"late":0.173},{"week":"2017-11-27/2017-12-03","orders":2046,"surge_index":1.59,"late":0.146},{"week":"2018-07-30/2018-08-05","orders":2002,"surge_index":1.44,"late":0.092},{"week":"2018-07-16/2018-07-22","orders":1649,"surge_index":1.33,"late":0.03},{"week":"2018-08-06/2018-08-12","orders":1931,"surge_index":1.32,"late":0.085}],"nov_uplift_2017":1.71,"dec_uplift_2017":1.24,"surge_late_correlation":0.33},"sop_acc":[["Electronics & IT","3-month moving average",22.3,8.5],["Electronics & IT","Damped Holt",23.4,13.0],["Electronics & IT","Naive (last month)",12.2,7.4],["Gifts, Toys & Baby","3-month moving average",17.9,5.4],["Gifts, Toys & Baby","Damped Holt",17.3,7.4],["Gifts, Toys & Baby","Naive (last month)",13.5,1.6],["Health & Beauty","3-month moving average",7.0,-6.9],["Health & Beauty","Damped Holt",6.2,0.1],["Health & Beauty","Naive (last month)",6.2,-3.2],["Home & Furniture","3-month moving average",10.6,-0.7],["Home & Furniture","Damped Holt",7.9,0.5],["Home & Furniture","Naive (last month)",6.7,0.4],["Other","3-month moving average",5.5,-0.3],["Other","Damped Holt",14.2,8.0],["Other","Naive (last month)",10.4,1.2],["Sports & Leisure","3-month moving average",16.9,8.5],["Sports & Leisure","Damped Holt",15.7,12.2],["Sports & Leisure","Naive (last month)",14.9,5.0],["Total","3-month moving average",4.9,1.8],["Total","Damped Holt",6.4,5.7],["Total","Naive (last month)",4.5,1.8]],"sop_bt":[["Electronics & IT","2018-02","Naive (last month)",1785,1589],["Electronics & IT","2018-02","3-month moving average",1785,1278],["Electronics & IT","2018-02","Damped Holt",1785,1354],["Electronics & IT","2018-03","Naive (last month)",1513,1785],["Electronics & IT","2018-03","3-month moving average",1513,1435],["Electronics & IT","2018-03","Damped Holt",1513,1881],["Electronics & IT","2018-04","Naive (last month)",1219,1513],["Electronics & IT","2018-04","3-month moving average",1219,1629],["Electronics & IT","2018-04","Damped Holt",1219,1610],["Electronics & IT","2018-05","Naive (last month)",1127,1219],["Electronics & IT","2018-05","3-month moving average",1127,1506],["Electronics & IT","2018-05","Damped Holt",1127,1387],["Electronics & IT","2018-06","Naive (last month)",974,1127],["Electronics & IT","2018-06","3-month moving average",974,1286],["Electronics & IT","2018-06","Damped Holt",974,1451],["Electronics & IT","2018-07","Naive (last month)",951,974],["Electronics & IT","2018-07","3-month moving average",951,1107],["Electronics & IT","2018-07","Damped Holt",951,1004],["Electronics & IT","2018-08","Naive (last month)",961,951],["Electronics & IT","2018-08","3-month moving average",961,1017],["Electronics & IT","2018-08","Damped Holt",961,948],["Gifts, Toys & Baby","2018-02","Naive (last month)",870,1070],["Gifts, Toys & Baby","2018-02","3-month moving average",870,1264],["Gifts, Toys & Baby","2018-02","Damped Holt",870,1243],["Gifts, Toys & Baby","2018-03","Naive (last month)",1162,870],["Gifts, Toys & Baby","2018-03","3-month moving average",1162,1055],["Gifts, Toys & Baby","2018-03","Damped Holt",1162,931],["Gifts, Toys & Baby","2018-04","Naive (last month)",1175,1162],["Gifts, Toys & Baby","2018-04","3-month moving average",1175,1034],["Gifts, Toys & Baby","2018-04","Damped Holt",1175,1148],["Gifts, Toys & Baby","2018-05","Naive (last month)",1288,1175],["Gifts, Toys & Baby","2018-05","3-month moving average",1288,1069],["Gifts, Toys & Baby","2018-05","Damped Holt",1288,1177],["Gifts, Toys & Baby","2018-06","Naive (last month)",1009,1288],["Gifts, Toys & Baby","2018-06","3-month moving average",1009,1208],["Gifts, Toys & Baby","2018-06","Damped Holt",1009,1232],["Gifts, Toys & Baby","2018-07","Naive (last month)",1037,1009],["Gifts, Toys & Baby","2018-07","3-month moving average",1037,1157],["Gifts, Toys & Baby","2018-07","Damped Holt",1037,1204],["Gifts, Toys & Baby","2018-08","Naive (last month)",951,1037],["Gifts, Toys & Baby","2018-08","3-month moving average",951,1111],["Gifts, Toys & Baby","2018-08","Damped Holt",951,1114],["Health & Beauty","2018-02","Naive (last month)",887,862],["Health & Beauty","2018-02","3-month moving average",887,822],["Health & Beauty","2018-02","Damped Holt",887,821],["Health & Beauty","2018-03","Naive (last month)",881,887],["Health & Beauty","2018-03","3-month moving average",881,819],["Health & Beauty","2018-03","Damped Holt",881,958],["Health & Beauty","2018-04","Naive (last month)",873,881],["Health & Beauty","2018-04","3-month moving average",873,877],["Health & Beauty","2018-04","Damped Holt",873,890],["Health & Beauty","2018-05","Naive (last month)",971,873],["Health & Beauty","2018-05","3-month moving average",971,880],["Health & Beauty","2018-05","Damped Holt",971,901],["Health & Beauty","2018-06","Naive (last month)",1081,971],["Health & Beauty","2018-06","3-month moving average",1081,908],["Health & Beauty","2018-06","Damped Holt",1081,1009],["Health & Beauty","2018-07","Naive (last month)",993,1081],["Health & Beauty","2018-07","3-month moving average",993,975],["Health & Beauty","2018-07","Damped Holt",993,1085],["Health & Beauty","2018-08","Naive (last month)",1075,993],["Health & Beauty","2018-08","3-month moving average",1075,1015],["Health & Beauty","2018-08","Damped Holt",1075,1101],["Home & Furniture","2018-02","Naive (last month)",2270,2496],["Home & Furniture","2018-02","3-month moving average",2270,2480],["Home & Furniture","2018-02","Damped Holt",2270,2245],["Home & Furniture","2018-03","Naive (last month)",2621,2270],["Home & Furniture","2018-03","3-month moving average",2621,2185],["Home & Furniture","2018-03","Damped Holt",2621,2430],["Home & Furniture","2018-04","Naive (last month)",2743,2621],["Home & Furniture","2018-04","3-month moving average",2743,2462],["Home & Furniture","2018-04","Damped Holt",2743,2428],["Home & Furniture","2018-05","Naive (last month)",2827,2743],["Home & Furniture","2018-05","3-month moving average",2827,2545],["Home & Furniture","2018-05","Damped Holt",2827,2700],["Home & Furniture","2018-06","Naive (last month)",2472,2827],["Home & Furniture","2018-06","3-month moving average",2472,2730],["Home & Furniture","2018-06","Damped Holt",2472,2702],["Home & Furniture","2018-07","Naive (last month)",2425,2472],["Home & Furniture","2018-07","3-month moving average",2425,2681],["Home & Furniture","2018-07","Damped Holt",2425,2771],["Home & Furniture","2018-08","Naive (last month)",2417,2425],["Home & Furniture","2018-08","3-month moving average",2417,2575],["Home & Furniture","2018-08","Damped Holt",2417,2584],["Other","2018-02","Naive (last month)",1034,1259],["Other","2018-02","3-month moving average",1034,1028],["Other","2018-02","Damped Holt",1034,1287],["Other","2018-03","Naive (last month)",1063,1034],["Other","2018-03","3-month moving average",1063,1080],["Other","2018-03","Damped Holt",1063,1200],["Other","2018-04","Naive (last month)",1182,1063],["Other","2018-04","3-month moving average",1182,1119],["Other","2018-04","Damped Holt",1182,1117],["Other","2018-05","Naive (last month)",1043,1182],["Other","2018-05","3-month moving average",1043,1093],["Other","2018-05","Damped Holt",1043,1192],["Other","2018-06","Naive (last month)",968,1043],["Other","2018-06","3-month moving average",968,1096],["Other","2018-06","Damped Holt",968,1267],["Other","2018-07","Naive (last month)",1075,968],["Other","2018-07","3-month moving average",1075,1064],["Other","2018-07","Damped Holt",1075,1018],["Other","2018-08","Naive (last month)",1167,1075],["Other","2018-08","3-month moving average",1167,1029],["Other","2018-08","Damped Holt",1167,1055],["Sports & Leisure","2018-02","Naive (last month)",826,932],["Sports & Leisure","2018-02","3-month moving average",826,855],["Sports & Leisure","2018-02","Damped Holt",826,882],["Sports & Leisure","2018-03","Naive (last month)",977,826],["Sports & Leisure","2018-03","3-month moving average",977,821],["Sports & Leisure","2018-03","Damped Holt",977,946],["Sports & Leisure","2018-04","Naive (last month)",783,977],["Sports & Leisure","2018-04","3-month moving average",783,912],["Sports & Leisure","2018-04","Damped Holt",783,919],["Sports & Leisure","2018-05","Naive (last month)",669,783],["Sports & Leisure","2018-05","3-month moving average",669,862],["Sports & Leisure","2018-05","Damped Holt",669,849],["Sports & Leisure","2018-06","Naive (last month)",574,669],["Sports & Leisure","2018-06","3-month moving average",574,810],["Sports & Leisure","2018-06","Damped Holt",574,859],["Sports & Leisure","2018-07","Naive (last month)",611,574],["Sports & Leisure","2018-07","3-month moving average",611,675],["Sports & Leisure","2018-07","Damped Holt",611,667],["Sports & Leisure","2018-08","Naive (last month)",677,611],["Sports & Leisure","2018-08","3-month moving average",677,618],["Sports & Leisure","2018-08","Damped Holt",677,617],["Total","2018-02","Naive (last month)",7672,8208],["Total","2018-02","3-month moving average",7672,7727],["Total","2018-02","Damped Holt",7672,7824],["Total","2018-03","Naive (last month)",8217,7672],["Total","2018-03","3-month moving average",8217,7396],["Total","2018-03","Damped Holt",8217,8319],["Total","2018-04","Naive (last month)",7975,8217],["Total","2018-04","3-month moving average",7975,8032],["Total","2018-04","Damped Holt",7975,7842],["Total","2018-05","Naive (last month)",7925,7975],["Total","2018-05","3-month moving average",7925,7955],["Total","2018-05","Damped Holt",7925,8221],["Total","2018-06","Naive (last month)",7078,7925],["Total","2018-06","3-month moving average",7078,8039],["Total","2018-06","Damped Holt",7078,8793],["Total","2018-07","Naive (last month)",7092,7078],["Total","2018-07","3-month moving average",7092,7659],["Total","2018-07","Damped Holt",7092,8047],["Total","2018-08","Naive (last month)",7248,7092],["Total","2018-08","3-month moving average",7248,7365],["Total","2018-08","Damped Holt",7248,7190]],"sop_weekly":[["2017-06-05",814,2.2,9.1,2.6,1.17,"1.10-1.30 (busy)"],["2017-06-12",726,4.0,9.3,3.1,0.97,"0.95-1.10 (normal)"],["2017-06-19",635,3.5,8.3,2.6,0.82,"< 0.95 (quiet)"],["2017-06-26",706,2.7,8.8,2.4,0.92,"< 0.95 (quiet)"],["2017-07-03",794,2.3,8.7,2.7,1.04,"0.95-1.10 (normal)"],["2017-07-10",926,3.2,9.2,2.7,1.2,"1.10-1.30 (busy)"],["2017-07-17",937,2.9,8.1,2.8,1.22,"1.10-1.30 (busy)"],["2017-07-24",893,2.9,8.1,2.7,1.13,"1.10-1.30 (busy)"],["2017-07-31",954,2.9,8.0,2.7,1.19,"1.10-1.30 (busy)"],["2017-08-07",911,2.9,8.1,2.6,1.11,"1.10-1.30 (busy)"],["2017-08-14",1008,2.6,8.0,2.8,1.19,"1.10-1.30 (busy)"],["2017-08-21",862,2.8,7.9,2.7,0.97,"0.95-1.10 (normal)"],["2017-08-28",979,3.2,8.1,2.5,1.08,"0.95-1.10 (normal)"],["2017-09-04",879,4.2,8.3,3.2,0.94,"< 0.95 (quiet)"],["2017-09-11",1136,6.6,9.0,2.6,1.22,"1.10-1.30 (busy)"],["2017-09-18",956,4.4,8.9,2.6,1.0,"0.95-1.10 (normal)"],["2017-09-25",925,2.4,8.6,2.6,0.96,"0.95-1.10 (normal)"],["2017-10-02",975,2.7,8.7,3.1,1.02,"0.95-1.10 (normal)"],["2017-10-09",1030,4.7,8.2,3.4,1.07,"0.95-1.10 (normal)"],["2017-10-16",1105,4.5,8.3,2.9,1.14,"1.10-1.30 (busy)"],["2017-10-23",950,4.1,8.3,2.9,0.95,"0.95-1.10 (normal)"],["2017-10-30",900,4.3,8.5,3.2,0.9,"< 0.95 (quiet)"],["2017-11-06",1168,5.0,9.1,3.3,1.17,"1.10-1.30 (busy)"],["2017-11-13",1259,8.3,9.6,3.7,1.26,"1.10-1.30 (busy)"],["2017-11-20",2915,17.3,12.4,3.8,2.81,"> 1.30 (surge)"],["2017-11-27",2046,14.6,12.4,3.4,1.59,"> 1.30 (surge)"],["2017-12-04",1631,10.4,12.4,3.3,1.15,"1.10-1.30 (busy)"],["2017-12-11",1367,5.6,11.9,2.9,0.91,"< 0.95 (quiet)"],["2017-12-18",952,6.1,11.2,3.4,0.62,"< 0.95 (quiet)"],["2017-12-25",857,3.4,10.2,3.6,0.56,"< 0.95 (quiet)"],["2018-01-01",1341,3.4,9.7,3.6,0.88,"< 0.95 (quiet)"],["2018-01-08",1738,4.0,10.2,3.2,1.12,"1.10-1.30 (busy)"],["2018-01-15",1704,6.8,10.4,3.1,1.06,"0.95-1.10 (normal)"],["2018-01-22",1545,7.4,10.7,3.1,1.06,"0.95-1.10 (normal)"],["2018-01-29",1561,6.5,12.3,2.9,1.12,"1.10-1.30 (busy)"],["2018-02-05",1541,8.6,12.6,3.6,1.11,"1.10-1.30 (busy)"],["2018-02-12",1595,12.9,12.5,3.1,1.14,"1.10-1.30 (busy)"],["2018-02-19",1713,19.0,14.2,3.0,1.15,"1.10-1.30 (busy)"],["2018-02-26",1849,26.3,15.6,3.1,1.16,"1.10-1.30 (busy)"],["2018-03-05",1598,24.8,15.0,2.8,0.97,"0.95-1.10 (normal)"],["2018-03-12",1541,21.1,13.6,2.8,0.94,"< 0.95 (quiet)"],["2018-03-19",1671,11.8,10.8,2.8,1.03,"0.95-1.10 (normal)"],["2018-03-26",1431,11.1,10.4,3.1,0.88,"< 0.95 (quiet)"],["2018-04-02",1555,6.9,9.1,2.4,0.96,"0.95-1.10 (normal)"],["2018-04-09",1522,3.5,8.6,2.5,0.94,"< 0.95 (quiet)"],["2018-04-16",1637,3.7,8.6,1.7,1.02,"0.95-1.10 (normal)"],["2018-04-23",1648,3.8,8.5,2.3,1.03,"0.95-1.10 (normal)"],["2018-04-30",1734,3.7,7.9,2.3,1.1,"1.10-1.30 (busy)"],["2018-05-07",1943,6.4,8.0,2.2,1.22,"1.10-1.30 (busy)"],["2018-05-14",1805,12.1,9.7,2.1,1.1,"0.95-1.10 (normal)"],["2018-05-21",941,4.0,9.6,2.4,0.57,"< 0.95 (quiet)"],["2018-05-28",1075,0.4,8.1,3.0,0.67,"< 0.95 (quiet)"],["2018-06-04",1421,1.3,7.5,2.3,0.92,"< 0.95 (quiet)"],["2018-06-11",1497,1.7,6.7,2.0,0.98,"0.95-1.10 (normal)"],["2018-06-18",1442,1.0,6.1,2.1,0.96,"0.95-1.10 (normal)"],["2018-06-25",1378,0.7,5.8,2.0,0.93,"< 0.95 (quiet)"],["2018-07-02",1178,1.4,5.9,1.7,0.82,"< 0.95 (quiet)"],["2018-07-09",972,5.3,7.4,3.5,0.72,"< 0.95 (quiet)"],["2018-07-16",1649,3.0,6.2,2.3,1.33,"> 1.30 (surge)"],["2018-07-23",1610,2.7,5.8,2.0,1.21,"1.10-1.30 (busy)"],["2018-07-30",2002,9.2,5.7,2.6,1.44,"> 1.30 (surge)"],["2018-08-06",1931,8.5,5.8,2.4,1.32,"> 1.30 (surge)"],["2018-08-13",1839,3.6,5.3,1.9,1.21,"1.10-1.30 (busy)"]],"sop_plan":[["Electronics & IT","2018-09",961,1.0,961],["Electronics & IT","2018-10",961,1.0,961],["Electronics & IT","2018-11",961,1.74,1675],["Electronics & IT","2018-12",961,1.24,1187],["Gifts, Toys & Baby","2018-09",951,1.0,951],["Gifts, Toys & Baby","2018-10",951,1.0,951],["Gifts, Toys & Baby","2018-11",951,1.52,1448],["Gifts, Toys & Baby","2018-12",951,1.25,1185],["Health & Beauty","2018-09",1075,1.0,1075],["Health & Beauty","2018-10",1075,1.0,1075],["Health & Beauty","2018-11",1075,1.64,1765],["Health & Beauty","2018-12",1075,1.3,1398],["Home & Furniture","2018-09",2417,1.0,2417],["Home & Furniture","2018-10",2417,1.0,2417],["Home & Furniture","2018-11",2417,1.95,4701],["Home & Furniture","2018-12",2417,1.1,2667],["Other","2018-09",1167,1.0,1167],["Other","2018-10",1167,1.0,1167],["Other","2018-11",1167,1.77,2062],["Other","2018-12",1167,1.91,2224],["Sports & Leisure","2018-09",677,1.0,677],["Sports & Leisure","2018-10",677,1.0,677],["Sports & Leisure","2018-11",677,1.37,928],["Sports & Leisure","2018-12",677,1.04,707],["Total","2018-09",7248,1.0,7248],["Total","2018-10",7248,1.0,7248],["Total","2018-11",7248,1.71,12372],["Total","2018-12",7248,1.24,9006]],"sop_hist":{"months":["2017-01","2017-02","2017-03","2017-04","2017-05","2017-06","2017-07","2017-08","2017-09","2017-10","2017-11","2017-12","2018-01","2018-02","2018-03","2018-04","2018-05","2018-06","2018-07","2018-08"],"fams":["Electronics & IT","Gifts, Toys & Baby","Health & Beauty","Home & Furniture","Other","Sports & Leisure"],"vals":[[120,311,499,391,687,540,665,724,661,846,1313,931,1589,1785,1513,1219,1127,974,951,961],[135,208,351,383,690,564,737,793,952,1014,1497,1225,1070,870,1162,1175,1288,1009,1037,951],[119,217,317,294,435,414,442,488,540,550,895,709,862,887,881,873,971,1081,993,1075],[360,715,1142,935,1313,1237,1644,1710,1539,1705,3155,1790,2496,2270,2621,2743,2827,2472,2425,2417],[97,266,356,326,478,369,449,555,458,536,878,947,1259,1034,1063,1182,1043,968,1075,1167],[124,234,335,355,533,459,582,640,681,671,927,706,932,826,977,783,669,574,611,677]]}};
+const $=s=>document.querySelector(s);
+const fmt=(n,d=0)=>n==null?'–':Number(n).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const mon=l=>{const p=l.split('-');return ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+p[1]-1]+' '+p[0].slice(2)};
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ================= charts ================= */
+function combo(el,o){
+  el.innerHTML=`<div class="lg"></div><div class="fig"><svg></svg><div class="tt"></div></div>`;
+  const lg=el.querySelector('.lg'),s=el.querySelector('svg'),tt=el.querySelector('.tt');
+  const off=new Set();
+  lg.innerHTML=o.series.map((se,i)=>`<button type="button" data-i="${i}"><i style="background:${se.c}"></i>${se.name}</button>`).join('');
+  lg.onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;off.has(i)?off.delete(i):off.add(i);b.classList.toggle('off');draw()};
+  let geo=null;
+  function draw(){
+    const W=s.clientWidth,H=s.clientHeight;if(!W)return;
+    const hasR=o.series.some(x=>x.axis==='R');
+    const m={l:46,r:hasR?46:14,t:12,b:26},iw=W-m.l-m.r,ih=H-m.t-m.b,n=o.labels.length;
+    const bw=iw/n,x=i=>m.l+bw*(i+.5);
+    const ax=a=>{const A=o[a];return v=>m.t+ih-(v-A.min)/(A.max-A.min)*ih};
+    const yL=ax('yL'),yR=hasR?ax('yR'):null;
+    let g='';
+    o.yL.ticks.forEach(t=>{g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${yL(t)}" y2="${yL(t)}" stroke="${css('--line')}"/><text x="${m.l-6}" y="${yL(t)+4}" text-anchor="end">${o.yL.f(t)}</text>`});
+    if(hasR)o.yR.ticks.forEach(t=>{g+=`<text x="${W-m.r+6}" y="${yR(t)+4}">${o.yR.f(t)}</text>`});
+    const step=Math.max(1,Math.ceil(n/(W<520?4:9)));
+    o.labels.forEach((l,i)=>{if(i%step===0)g+=`<text x="${x(i)}" y="${H-6}" text-anchor="middle">${o.lf?o.lf(l):l}</text>`});
+    if(o.mark!=null&&o.mark>=0){const xm=x(o.mark)-bw/2;g+=`<line x1="${xm}" x2="${xm}" y1="${m.t}" y2="${m.t+ih}" stroke="${css('--coral')}" stroke-dasharray="4 4"/><text x="${xm+5}" y="${m.t+ih-6}" style="fill:${css('--coral')}">${o.markLabel}</text>`}
+    o.series.forEach((se,si)=>{if(off.has(si))return;const y=se.axis==='R'?yR:yL;
+      if(se.type==='bar'){se.v.forEach((v,i)=>{if(v==null)return;const yy=y(v),y0=y(Math.max(o[se.axis==='R'?'yR':'yL'].min,0));g+=`<rect x="${x(i)-bw*.36}" y="${Math.min(yy,y0)}" width="${bw*.72}" height="${Math.abs(y0-yy)}" fill="${se.c}" opacity="${se.op||.85}" rx="1.5"/>`})}
+      else{let d='',pen=false;se.v.forEach((v,i)=>{if(v==null){pen=false;return}d+=(pen?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1);pen=true});
+        g+=`<path d="${d}" fill="none" stroke="${se.c}" stroke-width="${se.w||2.4}" ${se.dash?'stroke-dasharray="6 5"':''} stroke-linejoin="round"/>`;
+        if(n<40)se.v.forEach((v,i)=>{if(v!=null)g+=`<circle cx="${x(i)}" cy="${y(v)}" r="2.6" fill="${se.c}"/>`})}});
+    g+=`<line class="cur" x1="0" x2="0" y1="${m.t}" y2="${m.t+ih}" stroke="${css('--mut')}" opacity="0"/>`;
+    s.innerHTML=g;geo={m,bw,n,x};
+  }
+  s.addEventListener('pointermove',e=>{if(!geo)return;const r=s.getBoundingClientRect(),px=e.clientX-r.left;const i=Math.max(0,Math.min(geo.n-1,Math.floor((px-geo.m.l)/geo.bw)));
+    const cur=s.querySelector('.cur');cur.setAttribute('x1',geo.x(i));cur.setAttribute('x2',geo.x(i));cur.setAttribute('opacity',.6);
+    tt.innerHTML=`<b>${o.lf?o.lf(o.labels[i]):o.labels[i]}</b><br>`+o.series.filter((_,k)=>!off.has(k)).map(se=>`${se.name}: ${se.v[i]==null?'–':se.tf?se.tf(se.v[i]):se.v[i]}`).join('<br>');
+    tt.style.left=Math.min(r.width-80,Math.max(80,geo.x(i)))+'px';tt.style.top='40px';tt.style.opacity=1});
+  s.addEventListener('pointerleave',()=>{tt.style.opacity=0;const c=s.querySelector('.cur');c&&c.setAttribute('opacity',0)});
+  const ro=new ResizeObserver(draw);ro.observe(s);
+}
+function rows(el,data,max,opt={}){el.innerHTML=`<div class="rows">${data.map(r=>`<div class="row"><span>${r[0]}</span><span class="t">${r[3]!=null?`<i class="p" style="width:${(r[3]/max*100).toFixed(1)}%"></i>`:''}<i class="${r[4]||''}" style="width:${(r[1]/max*100).toFixed(1)}%"></i></span><em>${r[2]}</em></div>`).join('')}</div>`}
+
+function pairs(el,items,{a='Traditional',b='Digital twin',ca='#7d848c',cb='#f2b24c'}={}){
+ el.innerHTML=`<div class="prs"><div class="pleg"><span><i style="background:${ca}"></i>${a}</span><span><i style="background:${cb}"></i>${b}</span></div>${items.map(([l,x,y,fx,fy,better])=>{const m=Math.max(x,y)*1.08;
+  return `<div class="pr"><div class="pl">${l}${better?`<em>${better}</em>`:''}</div><div class="pb"><span class="t"><i style="width:${(x/m*100).toFixed(1)}%;background:${ca}"></i></span><b>${fx}</b></div><div class="pb"><span class="t"><i style="width:${(y/m*100).toFixed(1)}%;background:${cb}"></i></span><b>${fy}</b></div></div>`}).join('')}</div>`}
+function netFig(el){el.innerHTML=`<svg viewBox="0 0 560 228" class="nfig" role="img" aria-label="Closed-loop e-waste network: collection points, sorting, recycling, recovered material back to producers">
+ <defs><marker id="na" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9aa1a9"/></marker></defs>
+ ${[40,85,130,175].map((y,i)=>`<circle cx="60" cy="${y}" r="13" fill="#15191d" stroke="#9aa1a9"/><text x="60" y="${y+4}" text-anchor="middle" class="nf">C${i+1}</text><path d="M75 ${y}L205 ${y<100?95:115}" stroke="#9aa1a9" stroke-width="1.4" fill="none" marker-end="url(#na)"/>`).join('')}
+ <rect x="210" y="80" width="110" height="50" rx="8" fill="#15191d" stroke="#f2b24c"/><text x="265" y="102" text-anchor="middle" class="nf b">Sorting</text><text x="265" y="118" text-anchor="middle" class="nf">facility choice</text>
+ <path d="M322 98L405 62" stroke="#9aa1a9" stroke-width="1.4" fill="none" marker-end="url(#na)"/><path d="M322 112L405 148" stroke="#9aa1a9" stroke-width="1.4" fill="none" marker-end="url(#na)"/>
+ <rect x="410" y="38" width="120" height="44" rx="8" fill="#15191d" stroke="#9aa1a9"/><text x="470" y="58" text-anchor="middle" class="nf b">Recycling A</text><text x="470" y="73" text-anchor="middle" class="nf">capacity, cost</text>
+ <rect x="410" y="128" width="120" height="44" rx="8" fill="#15191d" stroke="#9aa1a9"/><text x="470" y="148" text-anchor="middle" class="nf b">Recycling B</text><text x="470" y="163" text-anchor="middle" class="nf">capacity, cost</text>
+ <path d="M470 176C470 198 120 198 70 192" stroke="#f2b24c" stroke-width="1.4" stroke-dasharray="4 4" fill="none" marker-end="url(#na)"/><text x="270" y="222" text-anchor="middle" class="nf" style="fill:#f2b24c">recovered material back to producers (closed loop)</text>
+ <text x="60" y="16" text-anchor="middle" class="nf">collection points</text></svg>`}
+const C={a:'#e8eaed',b:'#ef6a45',c:'#f2b24c',d:'#7d848c',e:'#59606a',f:'#c9a27e',g:'#b7bcc2'};
+const darkFix=()=>matchMedia('(prefers-color-scheme: dark)').matches&&document.documentElement.dataset.theme!=='light'||document.documentElement.dataset.theme==='dark';
+const A=()=>C.a;
+
+/* ================= reports ================= */
+const H=D.sop_hist,tot=H.months.map((_,i)=>H.vals.reduce((s,f)=>s+f[i],0));
+const planT=D.sop_plan.filter(r=>r[0]==='Total');
+const vend=[...D.mrp_vendors].sort((a,b)=>b[5]-a[5]);
+const pct=v=>v.toFixed(1)+'%';
+const kfmt=(name,v)=>{if(v==null)return '–';if(/OTIF|available/.test(name))return (v*100).toFixed(1)+'%';if(/EUR/.test(name))return '€'+fmt(v);return fmt(v,v<100&&v%1?2:0)};
+const R={
+sop:{title:'S&OP: demand plan with a capacity warning',tag:'Real data · Olist marketplace, Brazil, 2017–2018',stage:'S&OP Planning',
+ finding:'A simple last-month forecast beat moving average and damped Holt (9.8% error per family). Volume surges explain part of the late deliveries, but the Feb–Mar 2018 spike was a carrier problem at normal volume. The Sep–Dec 2018 plan carries a +71% November peak and needs carrier capacity booked ahead.',
+ kpis:[['9.8%','forecast error (WAPE), family level'],['4.5%','forecast error, total level'],['17.3%','late in Black Friday week 2017','bad'],['12,372','items planned for Nov 2018 (+71%)','good']],
+ charts:[
+  {t:'Monthly demand and the S&OP plan (order items)',w:1,note:'Plan = last-month baseline × 2017 event uplift per family. Click legend items to hide series.',r:el=>{const L=H.months.concat(planT.map(p=>p[1]));const n=H.months.length;combo(el,{labels:L,lf:mon,yL:{min:0,max:13000,ticks:[0,4000,8000,12000],f:t=>t?t/1000+'k':'0'},mark:n,markLabel:'Plan',series:[{name:'Actual',v:tot.concat(planT.map(()=>null)),c:A(),tf:fmt},{name:'Demand plan',v:L.map((_,i)=>i<n-1?null:i===n-1?tot[n-1]:planT[i-n][4]),c:C.b,dash:1,tf:fmt},{name:'Baseline',v:L.map((_,i)=>i<n-1?null:i===n-1?tot[n-1]:planT[i-n][2]),c:C.e,dash:1,w:1.5,tf:fmt}]})}},
+  {t:'Demand by product family',w:1,note:'Home & Furniture carries the biggest November uplift (×1.95).',r:el=>{const cols=[A(),C.b,C.c,C.d,C.e,C.f];combo(el,{labels:H.months,lf:mon,yL:{min:0,max:3500,ticks:[0,1000,2000,3000],f:t=>t?t/1000+'k':'0'},series:H.fams.map((f,i)=>({name:f,v:H.vals[i],c:cols[i],w:2,tf:fmt}))})}},
+  {t:'Weekly orders and late-delivery rate',w:1,note:'Bars: orders per week (left). Line: % delivered late (right). Black Friday and the Feb–Mar 2018 carrier slowdown stand out.',r:el=>{const w=D.sop_weekly;combo(el,{labels:w.map(r=>r[0]),lf:l=>l.slice(5)+'.'+l.slice(2,4),yL:{min:0,max:3000,ticks:[0,1000,2000,3000],f:t=>t?t/1000+'k':'0'},yR:{min:0,max:30,ticks:[0,10,20,30],f:t=>t+'%'},series:[{name:'Orders',type:'bar',v:w.map(r=>r[1]),c:C.d,op:.7,tf:fmt},{name:'Late %',axis:'R',v:w.map(r=>r[2]),c:C.b,tf:pct},{name:'Carrier transit (days)',axis:'R',v:w.map(r=>r[3]),c:C.c,w:1.6,dash:1,tf:v=>v+' d'}]})}},
+  {t:'Forecast error by family and method (WAPE)',r:el=>{const fams=H.fams;const rs=[];fams.forEach(f=>{const x=D.sop_acc.filter(a=>a[0]===f);const b=x.reduce((p,c)=>c[2]<p[2]?c:p);rs.push([`${f} · <span style="color:var(--mut)">${b[1].replace(' (last month)','')}</span>`,b[2],b[2]+'%',Math.max(...x.map(a=>a[2])),''])});rows(el,rs,40)},note:'Filled bar: best method. Outline: worst method.'},
+  {t:'Late rate by weekly volume surge',r:el=>{const b=D.sop_summary.surge_bands;rows(el,Object.entries(b).map(([k,v])=>[k+` · ${v.weeks} wks`,v.late_rate*100,pct(v.late_rate*100),null,v.late_rate>.09?'c':'']),12)},note:'Surge index = weekly orders ÷ trailing 8-week average, Jun 2017–Aug 2018.'}],
+ data:[
+  {n:'Monthly demand by family',c:['Month'].concat(H.fams,['Total']),rows:H.months.map((m,i)=>[m].concat(H.vals.map(f=>f[i]),[tot[i]]))},
+  {n:'Demand plan Sep–Dec 2018',c:['Family','Month','Baseline','Event uplift','Demand plan'],rows:D.sop_plan},
+  {n:'Forecast backtest (lag 1)',c:['Series','Month','Method','Actual','Forecast'],rows:D.sop_bt},
+  {n:'Accuracy by family & method',c:['Series','Method','WAPE %','Bias %'],rows:D.sop_acc},
+  {n:'Weekly volume vs late',c:['Week','Orders','Late %','Carrier transit d','Seller handover d','Surge index','Band'],rows:D.sop_weekly}],
+ method:['Mapped 70+ product categories to 6 families; counted order items per month (Jan 2017–Aug 2018, 112,279 items).','Demand review: backtested naive, 3-month moving average and damped Holt (grid-fitted) one month ahead on Feb–Aug 2018; scored with WAPE and bias.','Supply review: for each week, volume ÷ trailing 8-week average (surge index) against late rate, carrier transit time and seller handover time. Ramp-up weeks before Jun 2017 excluded.','Plan: baseline from the best method, times the family-level Nov/Dec uplift seen in 2017; bottom-up families reconciled against the top-down total (12,579 vs 12,372 in November).','Actions proposed: book carrier capacity for Black Friday week, check seller readiness in October, widen the delivery promise in peak week; add a carrier-transit trigger next to the demand trigger.'],
+ src:'Source: Brazilian E-Commerce Public Dataset by Olist (Kaggle, CC BY-NC-SA 4.0). Analysis in Python (pandas); report also built in Power BI.'},
+mrp:{title:'Supplier lead times and MRP reset: supplier OTIF from 69% to 88%',tag:'Simulated SAP-style ERP data · generator written in Python',sim:1,stage:'Procurement',
+ finding:'Planned delivery times in MRP were far below what vendors really needed, so stock arrived too late: 96% of late customer order lines were "no stock in time". Resetting lead times from goods receipts, switching two slow vendors and setting safety stock by ABC-XYZ class lifted supplier OTIF from 69.2% to 87.6% and customer OTIF from 89.4% to 98.1%, with 7% more inventory and 26% less excess stock.',
+ kpis:[['87.6%','supplier OTIF (was 69.2%)','good'],['98.1%','customer OTIF (was 89.4%)','good'],['0','overtime shifts (was 36)','good'],['+7%','average inventory value']],
+ charts:[
+  {t:'Customer OTIF by month, % of order lines',w:1,note:'The dashed line is the same simulation re-run with the old MRP parameters.',r:el=>{const nc=Object.fromEntries(D.mrp_otif_nc);const L=D.mrp_otif.map(r=>r[0]);combo(el,{labels:L,lf:mon,yL:{min:60,max:100,ticks:[60,70,80,90,100],f:t=>t+'%'},mark:L.indexOf('2025-07'),markLabel:'Go-live',series:[{name:'Actual',v:D.mrp_otif.map(r=>r[1]),c:A(),tf:pct},{name:'Without the project',v:L.map(l=>nc[l]??null),c:C.b,dash:1,tf:pct}]})}},
+  {t:'Root causes of late lines (H2 2024 – H1 2025)',r:el=>rows(el,D.mrp_root.map(([k,v],i)=>[k,v,fmt(v),null,i<2?'c':'']),3700),note:'Each late line traced to the master-data issue on its material.'},
+  {t:'Supplier lead time: planned vs actual (days)',r:el=>rows(el,vend.slice(0,12).map(v=>[`${v[1].split(' ').slice(0,2).join(' ')} · ${v[2]}`,v[4],`${v[3]} → ${v[4]} d`,v[3],v[5]>20?'c':'']),24),note:'Outline: planned (PLIFZ). Bar: actual from goods receipts. 12 slowest vs plan of 35 vendors.'},
+  {t:'Warehouse: pick lines per picker hour and overtime',w:1,note:'Dips: new hires in Apr and Oct 2024, summer heat, learning curve on the new bins after go-live.',r:el=>{const ot=Object.fromEntries(D.mrp_ot);const L=D.mrp_picks.map(r=>r[0]);combo(el,{labels:L,lf:mon,yL:{min:0,max:30,ticks:[0,10,20,30],f:t=>t},yR:{min:0,max:20,ticks:[0,10,20],f:t=>t},mark:L.indexOf('2025-07'),markLabel:'Go-live',series:[{name:'Overtime shifts',type:'bar',axis:'R',v:L.map(l=>ot[l]??0),c:C.b,op:.45},{name:'Pick lines / picker hour',v:D.mrp_picks.map(r=>r[1]),c:A()}]})}}],
+ data:[
+  {n:'KPIs before / after',c:['KPI','Before (H2 2024)','After (H2 2025)','Without project (H2 2025)'],rows:D.mrp_kpi.map(r=>[r[0],kfmt(r[0],r[1]),kfmt(r[0],r[2]),kfmt(r[0],r[3])])},
+  {n:'Vendor lead time analysis',c:['Vendor','Name','Country','Planned LT d','Actual LT d','Gap %','OTIF %','PO lines','LT variation (CV)'],rows:D.mrp_vendors},
+  {n:'Root causes',c:['Root cause','Late lines'],rows:D.mrp_root},
+  {n:'Monthly OTIF',c:['Month','OTIF %','Without project %'],rows:D.mrp_otif.map(r=>[r[0],r[1],(Object.fromEntries(D.mrp_otif_nc))[r[0]]??''])},
+  {n:'Warehouse productivity',c:['Month','Pick lines / picker hour','Overtime shifts'],rows:D.mrp_picks.map(r=>[r[0],r[1],(Object.fromEntries(D.mrp_ot))[r[0]]??0])},
+  {n:'Master data findings',c:['Check','Materials'],rows:Object.entries(D.mrp_dq)}],
+ method:['Built a Python simulator of an MRO distributor (1,218 materials, 35 vendors, 180 customers) that writes SAP-style tables: MARA/MARC, LFA1, EKKO/EKPO, EKBE, VBAK/VBAP, LIKP/LIPS, MSEG, LTAP, weekly MARD.','Define & measure: customer OTIF per order line, supplier OTIF per PO line (+2 days), stock availability at order entry.','Analyse: traced each late line to stock, then to the material\'s MRP parameters; compared planned delivery time (PLIFZ) with actual goods-receipt lead time per vendor.','Improve (go-live 1 Jul 2025): safety stock per ABC-XYZ class at 90–98% service level, PLIFZ from actuals, 18 duplicates merged (309 postings), 2 vendors switched, ABC slotting of fast movers.','Control: counterfactual re-run without the changes (OTIF 83.0% in H2 2025) and a Power BI report with 38 DAX measures.'],
+ src:'All figures are model results from simulated data, not a real company. Python, pandas, Power BI (PBIP/TMDL).'},
+del:{title:'Delivery performance: 6,531 late orders traced to their cause',tag:'Real data · Olist marketplace, Brazil, 2017–2018',stage:'Distribution',
+ finding:'Most late orders (71%) lost their time in carrier transit, not at the seller. Late orders get a 1–2 star review 62% of the time against 9% when on time. A route-based promise date cut late deliveries from 8.75% to 7.95% in a 2018 backtest with the same average promise.',
+ kpis:[['93.2%','delivered on time'],['62%','of late orders get 1–2 stars','bad'],['4×','more likely late when the seller hands over late','bad'],['7.95%','late with route-based promise (was 8.75%)','good']],
+ charts:[
+  {t:'Late deliveries and volume by purchase month',w:1,note:'Bars: delivered orders (left). Line: % late (right).',r:el=>{const m=D.del_month;combo(el,{labels:m.map(r=>r[0]),lf:mon,yL:{min:0,max:8000,ticks:[0,4000,8000],f:t=>t?t/1000+'k':'0'},yR:{min:0,max:25,ticks:[0,10,20],f:t=>t+'%'},series:[{name:'Delivered orders',type:'bar',v:m.map(r=>r[1]),c:C.d,op:.6,tf:fmt},{name:'Late %',axis:'R',v:m.map(r=>r[2]),c:C.b,tf:pct}]})}},
+  {t:'Why orders were late',r:el=>{const c=D.del_summary.late_cause;rows(el,Object.entries(c).map(([k,v])=>[k,v,fmt(v),null,v>4000?'c':'']),4700)},note:'Each late order assigned to the stage that used up the promise.'},
+  {t:'Review score: on time vs late',r:el=>{const r=D.del_reviews,sa=r.reduce((s,x)=>s+x[1],0),sb=r.reduce((s,x)=>s+x[2],0);rows(el,r.slice().reverse().flatMap(x=>[[`${x[0]} stars · on time`,x[1]/sa*100,pct(x[1]/sa*100)],[`${x[0]} stars · late`,x[2]/sb*100,pct(x[2]/sb*100),null,'c']]),70)},note:'Share of reviews per score within each group.'},
+  {t:'Late rate by customer state (≥ 300 orders)',r:el=>rows(el,D.del_states.filter(s=>s[1]>=300).slice(0,12).map(s=>[s[0]+` · ${fmt(s[1])} orders`,s[2],pct(s[2]),null,s[2]>12?'c':'']),24),note:'North-East states run 2–3× the national late rate.'},
+  {t:'Promise model backtest (2018, 52,777 orders)',r:el=>{const P=D.del_promise;rows(el,[[`Olist today · ${P[0][4]} d promise`,P[0][5],P[0][5]+'%',null,'c']].concat(P.map(p=>[`Route model P${Math.round(p[0]*100)} · ${p[2]} d`,p[3],p[3]+'%',null,p[3]>P[0][5]?'c':''])),15)},note:'Late rate at each promise quantile. P90 matches Olist\'s average promise with fewer late orders.'}],
+ data:[
+  {n:'Monthly delivery KPIs',c:['Month','Delivered orders','Late %','Avg review','Median days','Median promised days'],rows:D.del_month},
+  {n:'By customer state',c:['State','Orders','Late %','Median days','Median carrier days','Avg review'],rows:D.del_states},
+  {n:'Promise model backtest',c:['Quantile','Orders','Model promise d','Model late %','Olist promise d','Olist late %'],rows:D.del_promise},
+  {n:'Reviews by delivery outcome',c:['Review score','On time','Late'],rows:D.del_reviews}],
+ method:['Joined orders, items, sellers, customers and reviews (99,441 orders; 96,203 delivered 2017–2018).','Split each delivery into approval, seller handover (vs shipping limit date) and carrier transit; compared with the promised date.','Assigned each late order to a cause: long carrier transit, seller handed over late, or a promise too tight for the route.','Built a route-based promise (P80–P95 of transit per seller-state → customer-state route, 90-day window, refreshed weekly) and backtested it on 2018 orders.','Power BI: 8 pages with drill-through to seller, a KPI field-parameter explorer and a what-if slider for the seller handover SLA (98% → about 1,050 fewer late orders).'],
+ src:'Source: Brazilian E-Commerce Public Dataset by Olist (Kaggle, CC BY-NC-SA 4.0). Python, Power BI.'},
+make:{title:'Production output and material availability at Gerresheimer',tag:'Work experience · internship 06–10.2024',stage:'Production',
+ finding:'At Gerresheimer\'s Pfreimd plant (medical systems) I recalculated reorder points and safety stocks in SAP S/4HANA from consumption and stock-reach data, which cut stock-outs by 15%, and gave management daily visibility of inventory and production output. Below is an interactive rebuild of the Power BI dashboards I built there.',
+ kpis:[['−15%','production material stock-outs after new reorder points & safety stocks','good'],['Daily','KPI report on production output'],['4','stock classes: raw material, components, purchased parts, finished goods']],
+ charts:[{t:'Stock-outs of production materials, before and after the reset',r:el=>pairs(el,[['Stock-outs (index, before = 100)',100,85,'100','85','−15%']],{a:'Before',b:'After new reorder points & safety stocks'}),note:'Shown as an index: the absolute numbers belong to the company.'}],data:[],dash:true,
+ method:['Extracted and structured raw and master data from SAP and MES with SQL and Python.','Derived stock and stock-reach KPIs for raw materials, components, purchased parts and finished goods.','Recalculated reorder points and safety stocks in SAP S/4HANA from consumption history (Excel, Power Query, VBA).','Built several BI dashboards for inventory and production performance and a daily KPI report for management.','Drafted an end-to-end inventory management concept based on these reports.'],
+ src:'Company data stays with the company. The dashboards above repeat the pages, visuals and filters of my Power BI report with anonymised sample values. Details from my internship reference (Praktikumszeugnis) and CV.'},
+thesis:{title:'Master\'s thesis: a digital twin of an SME warehouse',tag:'M.Sc. thesis · University of Duisburg-Essen · submitted 10.2025 · grade 2.3 · simulation with synthetic data',stage:'Warehousing',sim:true,
+ finding:'I built a Python simulation that runs a traditional SME warehouse and a digital-twin-supported warehouse side by side for 365 days under the same demand. In the model, order fulfilment time fell by 30%, inventory accuracy rose from 87% to 97.8% and stock-outs fell by 75%. Under a 200% demand spike the digital-twin warehouse kept 95% of throughput, the traditional one 75%. The thesis ends with a three-phase roadmap for German SMEs: readiness check, pilot, full integration.',
+ kpis:[['−30%','order fulfilment time (model)','good'],['87% → 97.8%','inventory accuracy (model)','good'],['−75%','stock-out frequency (model)','good'],['2.3','thesis grade']],
+ charts:[
+  {t:'Traditional vs digital-twin warehouse: key results',w:1,r:el=>pairs(el,[['Inventory accuracy',87.3,97.8,'87.3%','97.8%','higher is better'],['Order fulfilment time',28.3,19.7,'28.3 h','19.7 h','lower is better'],['Stock-out days per year',37,9,'37 days','9 days','lower is better'],['Annual operating cost',487,413,'€487k','€413k','lower is better']]),note:'Model results from synthetic data (thesis, chapter 4). Not measured in a real warehouse.'},
+  {t:'Stock-out rate under demand variability',r:el=>pairs(el,[['Low variability (σ = 8)',4.2,0.8,'4.2%','0.8%'],['Baseline (σ = 10)',10.1,2.5,'10.1%','2.5%'],['High variability (σ = 12)',24.7,7.3,'24.7%','7.3%']]),note:'Share of days with unmet demand, mean 100 orders per day. Model results from synthetic data (thesis, chapter 4). Not measured in a real warehouse.'},
+  {t:'Resilience: throughput under a 200% demand spike',r:el=>pairs(el,[['Throughput kept',75,95,'75%','95%','higher is better']]),note:'Model results from synthetic data (thesis, chapter 4). Not measured in a real warehouse.'},
+  {t:'Five-year total cost of ownership',r:el=>pairs(el,[['Total cost, 5 years',2.51,2.18,'€2.51M','€2.18M','−13%'],['Initial setup',15,45,'€15k','€45k','higher for the twin']]),note:'Undiscounted, 60 months. Model results from synthetic data (thesis, chapter 4). Not measured in a real warehouse.'}],
+ data:[],
+ method:['Reviewed research on digital twins and smart warehousing, and the financial, technical and organisational barriers that hold SMEs back.','Modelled two warehouses under identical inputs: a traditional warehouse model and a digital-twin model that adds sensing, forecasting and feedback to its decision rules.','Simulated order arrival, inventory checks, picking, replenishment and dispatch in hourly time steps over 365 days, with a 30-day warm-up and 30 runs per scenario (Python 3.10, NumPy, Pandas, Matplotlib, SimPy; parameters in JSON files).','Compared inventory accuracy, order fulfilment time, stock-out frequency, operating cost and resilience under demand spikes; tested the differences with t-tests, chi-square, ANOVA and Wilcoxon (p < 0.001).','Turned the results into a three-phase implementation roadmap for German SMEs: readiness assessment, pilot deployment, full integration.'],
+ src:'Thesis: "Enhancing Smart Warehousing and Supply Chain Efficiency through Digitalisation and Digital Twins", University of Duisburg-Essen, submitted 29.10.2025. Synthetic data calibrated against published benchmarks and industry reports; no company data. All figures are model results, not measurements from a real warehouse. Full thesis and code available on request.'},
+case:{title:'Case study: reverse logistics network for e-waste',tag:'University case study · University of Duisburg-Essen · 10.2024–01.2025',stage:'Case study',
+ finding:'I designed a mixed-integer linear programming (MILP) model in Python for a closed-loop e-waste network in Germany under the WEEE Directive and Extended Producer Responsibility, and weighed logistics cost against recycling targets. The optimised network cut transport costs by up to 12%.',
+ kpis:[['up to 12%','lower transport cost in the optimised network','good'],['MILP','network optimisation model in Python'],['WEEE','EU directive and producer responsibility rules']],
+ charts:[{t:'Network structure in the model',w:1,r:netFig,note:'Decision variables: which sorting and recycling sites to open, which collection point serves which site, and the transport flows.'},{t:'Transport cost, best scenario',r:el=>pairs(el,[['Transport cost (index, base = 100)',100,88,'100','88','up to −12%']],{a:'Base network',b:'Optimised network'}),note:'Index of the best scenario in the case study.'}],data:[],
+ method:['Analysed the WEEE Directive and Extended Producer Responsibility obligations in Germany.','Modelled the network: collection points, sorting and recycling facilities, and the flows between them.','Formulated a MILP (facility choice, allocation, transport) that minimises logistics cost while meeting recycling KPIs, and solved it in Python.','Compared scenarios to show the trade-off between cost and sustainability.','Proposed strategies for collecting and recovering e-waste in a closed loop.'],
+ src:'University case study. Model and report available on request.'}
+};
+
+/* ---------- report shelf ---------- */
+function spark(vals,col){const mx=Math.max(...vals),mn=Math.min(...vals);const pts=vals.map((v,i)=>`${(i/(vals.length-1)*146+2).toFixed(1)},${(90-(v-mn)/(mx-mn||1)*80).toFixed(1)}`).join(' ');return `<svg viewBox="0 0 150 96" aria-hidden="true"><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="2.5" stroke-linejoin="round"/></svg>`}
+const THUMB={
+ make:()=>`<svg viewBox="0 0 150 96" aria-hidden="true"><text x="2" y="14" class="thx">stock-outs (index)</text><rect x="2" y="30" width="140" height="18" rx="3" fill="#59606a"/><text x="146" y="43" class="thv" text-anchor="end">100</text><rect x="2" y="58" width="119" height="18" rx="3" fill="#f2b24c"/><text x="125" y="71" class="thv">85</text></svg>`,
+ thesis:()=>`<svg viewBox="0 0 150 96" aria-hidden="true"><text x="2" y="14" class="thx">order fulfilment, hours</text><rect x="10" y="${88-50}" width="44" height="50" rx="3" fill="#59606a"/><text x="32" y="${88-54}" class="thv" text-anchor="middle">28.3</text><rect x="80" y="${88-35}" width="44" height="35" rx="3" fill="#f2b24c"/><text x="102" y="${88-39}" class="thv" text-anchor="middle">19.7</text><text x="32" y="96" class="thx" text-anchor="middle">traditional</text><text x="102" y="96" class="thx" text-anchor="middle">twin</text></svg>`,
+ case:()=>`<svg viewBox="0 0 150 96" aria-hidden="true">${[14,38,62,86].map(y=>`<circle cx="10" cy="${y}" r="5" fill="none" stroke="#9aa1a9"/><path d="M16 ${y}L58 50" stroke="#59606a"/>`).join('')}<rect x="58" y="40" width="30" height="20" rx="4" fill="none" stroke="#f2b24c"/><path d="M88 46L122 24M88 54L122 76" stroke="#59606a"/><rect x="122" y="14" width="24" height="18" rx="4" fill="none" stroke="#9aa1a9"/><rect x="122" y="68" width="24" height="18" rx="4" fill="none" stroke="#9aa1a9"/></svg>`};
+const shelf=[['sop',tot.concat(planT.map(p=>p[4])),'#f2b24c','S&OP Planning'],['mrp',D.mrp_otif.map(r=>r[1]),'#e8eaed','Procurement'],['del',D.del_month.map(r=>r[2]),'#ef6a45','Distribution'],['make',null,null,'Production'],['thesis',null,null,'Warehousing'],['case',null,null,'Case study']];
+$('#shelf').innerHTML=shelf.map(([k,v,c,st])=>{const r=R[k];const rowsN=r.data.reduce((s,d)=>s+d.rows.length,0);
+  return `<button class="rcard" type="button" data-r="${k}"><div><div class="tag ${r.sim?'sim':''}">${st} · ${r.tag}</div><h3>${r.title}</h3><p>${r.finding.match(/^.*?\.(?=\s|$)/)[0]}</p><span class="open">View project →</span></div>${v?spark(v,c):THUMB[k]?THUMB[k]():''}</button>`}).join('');
+$('#shelf').addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(b)openR(b.dataset.r)});
+
+/* ---------- modal ---------- */
+const modal=$('#modal');let cur=null,lastFocus=null,tab='r';
+function openR(k,t='r'){const r=R[k];if(!r)return;cur=k;lastFocus=document.activeElement;
+  $('#mt').textContent=r.title;$('#mtag').textContent=r.tag;$('#mtag').className='tag'+(r.sim?' sim':'');
+  $('#mtabs').style.display='';$('#mtabs').querySelector('[data-t=d]').style.display=r.data.length?'':'none';
+  modal.classList.add('on');document.body.style.overflow='hidden';showTab(t);$('#mx').focus();
+  if(location.hash!=='#report-'+k)history.replaceState(null,'','#report-'+k);
+}
+function closeR(){modal.classList.remove('on');document.body.style.overflow='';history.replaceState(null,'',cur==='skill'?'#skills':'#reports');cur=null;lastFocus&&lastFocus.focus()}
+function showTab(t){tab=t;const r=R[cur];for(const b of $('#mtabs').children)b.setAttribute('aria-selected',b.dataset.t===t);
+  const B=$('#mbody');B.scrollTop=0;
+  if(t==='r'){B.innerHTML=`<p class="finding">${r.finding}</p><div class="kpis">${r.kpis.map(k=>`<div class="${k[2]||''}"><b>${k[0]}</b>${k[1]}</div>`).join('')}</div>${r.dash?'<div id="gxd"></div>':''}<div class="charts"${r.dash?' style="margin-top:18px"':''}>${r.charts.map((c,i)=>`<div class="ch ${c.w?'wide':''}"><h3>${c.t}</h3><div id="c${i}"></div>${c.note?`<p class="note">${c.note}</p>`:''}</div>`).join('')}</div>${r.charts.length?'':`<div class="method" style="margin-top:22px">${methodHTML(r)}</div>`}`;
+    r.charts.forEach((c,i)=>c.r(document.getElementById('c'+i)));if(r.dash)GX.mount($('#gxd'))}
+  else if(t==='d')dataTab(B,r);
+  else B.innerHTML=`<div class="method">${methodHTML(r)}</div>`;
+}
+const methodHTML=r=>`<h3 style="margin-bottom:10px">How it was done</h3><ol>${r.method.map(m=>`<li>${m}</li>`).join('')}</ol><p class="src">${r.src}</p>`;
+function dataTab(B,r){
+  B.innerHTML=`<div class="dt"><select id="ds" aria-label="Dataset">${r.data.map((d,i)=>`<option value="${i}">${d.n}</option>`).join('')}</select><input id="dq" type="search" placeholder="Search rows" aria-label="Search rows"><span class="cnt" id="dc"></span><button class="btn s" id="dcopy" type="button">Copy as CSV</button></div><div class="tbl"><table id="dtb"></table></div>`;
+  let di=0,sortC=-1,dir=1;
+  const render=()=>{const d=r.data[di],q=$('#dq').value.toLowerCase();
+    let rs=d.rows.filter(x=>!q||x.join(' ').toLowerCase().includes(q));
+    if(sortC>=0)rs=[...rs].sort((a,b)=>{const x=a[sortC],y=b[sortC];return (typeof x==='number'&&typeof y==='number'?x-y:String(x).localeCompare(String(y)))*dir});
+    const num=d.c.map((_,j)=>d.rows.every(x=>typeof x[j]==='number'||x[j]===''||x[j]==null));
+    $('#dtb').innerHTML=`<thead><tr>${d.c.map((c,j)=>`<th class="${num[j]?'n':''}" data-j="${j}" ${sortC===j?`aria-sort="${dir>0?'ascending':'descending'}"`:''}>${c}</th>`).join('')}</tr></thead><tbody>${rs.map(x=>`<tr>${x.map((v,j)=>`<td class="${num[j]?'n':''}">${typeof v==='number'?v.toLocaleString('en-US',{maximumFractionDigits:2}):v??''}</td>`).join('')}</tr>`).join('')}</tbody>`;
+    $('#dc').textContent=`${fmt(rs.length)} of ${fmt(d.rows.length)} rows`};
+  $('#ds').onchange=e=>{di=+e.target.value;sortC=-1;render()};$('#dq').oninput=render;
+  $('#dtb').onclick=e=>{const th=e.target.closest('th');if(!th)return;const j=+th.dataset.j;dir=sortC===j?-dir:1;sortC=j;render()};
+  $('#dcopy').onclick=async()=>{const d=r.data[di];const csv=[d.c].concat(d.rows).map(x=>x.map(v=>{v=v??'';v=String(v);return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v}).join(',')).join('\n');
+    try{await navigator.clipboard.writeText(csv);$('#dcopy').textContent='Copied'}catch(err){$('#dcopy').textContent='Copy blocked'}setTimeout(()=>$('#dcopy').textContent='Copy as CSV',1800)};
+  render();
+}
+$('#mtabs').onclick=e=>{const b=e.target.closest('button');if(b&&cur)showTab(b.dataset.t)};
+$('#mx').onclick=closeR;modal.addEventListener('click',e=>{if(e.target===modal)closeR()});
+document.addEventListener('keydown',e=>{if(!cur)return;if(e.key==='Escape'){closeR();return}
+ if(e.key==='Tab'){const f=[...modal.querySelectorAll('button,a[href],input,select,textarea,[tabindex]:not([tabindex="-1"])')].filter(x=>!x.disabled&&x.offsetParent!==null);if(!f.length)return;
+  const a=f[0],z=f[f.length-1];if(!modal.contains(document.activeElement)){e.preventDefault();a.focus()}else if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
+const fromHash=()=>{const m=location.hash.match(/^#report-(sop|mrp|del|make|thesis|case)$/);if(m&&cur!==m[1])openR(m[1])};
+addEventListener('hashchange',fromHash);fromHash();
+
+/* ---------- toolkit ---------- */
+const TERMS=[
+['Planning','S&OP','Sales and operations planning: a monthly cycle that aligns the demand plan with supply, capacity and finance.','sop'],
+['Planning','Demand planning','Building the expected demand per product and period, as the input for supply and inventory plans.','sop'],
+['Planning','Forecasting','Predicting future demand from history, trends, seasonality and events.','sop'],
+['Planning','Forecast accuracy (WAPE, MAPE, bias)','Measuring how far forecasts are from actuals; bias shows if we systematically over- or under-forecast.','sop'],
+['Planning','Exponential smoothing','Forecast method that weights recent periods more; Holt adds a trend, damped Holt flattens it.','sop'],
+['Planning','Capacity planning','Checking whether people, machines, docks and carriers can handle the planned volume.','sop'],
+['Planning','Seasonality & event uplift','Recurring peaks (e.g. Black Friday) added on top of the baseline forecast.','sop'],
+['Planning','MRP','Material requirements planning: nets demand against stock and open orders and proposes purchase or production orders.','mrp'],
+['Planning','MPS','Master production schedule: what to produce, how much and when, at finished-goods level.',null],
+['Planning','DRP','Distribution requirements planning: replenishment across warehouses and distribution centres.',null],
+['Planning','Bill of materials (BOM)','Structured list of components and quantities needed to make one unit of a product.',null],
+['Planning','Lot sizing','Deciding order quantities (fixed, EOQ, period-based) to balance ordering and holding cost.',null],
+['Planning','IBP','Integrated business planning: S&OP extended to finance and strategy (e.g. SAP IBP).',null],
+['Planning','Rolling forecast','A forecast that is updated every period and always looks the same horizon ahead.',null],
+['Inventory','ABC analysis','Ranking items by value or volume: A few items carry most of it, C many items carry little.','mrp'],
+['Inventory','XYZ analysis','Ranking items by demand variability: X steady, Y fluctuating, Z irregular.','mrp'],
+['Inventory','ABC/XYZ matrix','Combining both to set different service levels and planning rules per class.','mrp'],
+['Inventory','Safety stock','Buffer stock that covers demand and lead-time uncertainty at a target service level.','mrp'],
+['Inventory','Reorder point','Stock level that triggers a new order: demand during lead time plus safety stock.','mrp'],
+['Inventory','EOQ','Economic order quantity: the order size that minimises ordering plus holding cost.',null],
+['Inventory','Service level','Probability of not running out during a replenishment cycle; drives safety stock.','mrp'],
+['Inventory','Fill rate','Share of demand delivered straight from stock.',null],
+['Inventory','Inventory turnover','How often stock is sold and replaced in a period; cost of goods sold ÷ average inventory.',null],
+['Inventory','Days of inventory / stock reach','How many days current stock lasts at expected demand.','make'],
+['Inventory','FIFO','First in, first out: oldest stock is issued first.',null],
+['Inventory','FEFO','First expired, first out: stock with the earliest expiry date is issued first (pharma, food).',null],
+['Inventory','LIFO','Last in, first out: newest stock is issued first.',null],
+['Inventory','Cycle counting','Counting part of the stock regularly instead of one full annual count.',null],
+['Inventory','Stocktaking & inventory differences','Physical count versus system stock and booking the differences.',null],
+['Inventory','Excess & obsolete stock','Stock above long-term need or no longer sellable; ties up cash.','mrp'],
+['Inventory','Consignment stock & VMI','Stock owned or managed by the supplier at the customer\'s site.',null],
+['Inventory','Bullwhip effect','Small changes in end demand become large swings further up the supply chain.',null],
+['Inventory','Push vs pull','Producing to forecast versus producing to actual demand signals.',null],
+['Procurement','Supplier evaluation','Rating suppliers on delivery, quality, price and risk.','w:KCM Technologies (supplier delivery performance and root causes)'],
+['Procurement','Supplier OTIF','Share of purchase order lines delivered on time and in full.','mrp'],
+['Procurement','Planned delivery time','Lead time stored in master data (PLIFZ); wrong values break MRP.','mrp'],
+['Procurement','MOQ','Minimum order quantity a supplier accepts.',null],
+['Procurement','Purchase order management','Creating, confirming, expediting and closing POs.','w:KCM Technologies (procurement and supplier follow-up)'],
+['Procurement','Dual sourcing','Using two suppliers for one item to reduce supply risk.',null],
+['Procurement','Incoterms','International rules for who pays and carries risk for transport (e.g. FCA, DAP, DDP).',null],
+['Procurement','Make-or-buy','Deciding whether to produce in-house or buy from a supplier.',null],
+['Procurement','Supplier risk management','Spotting and reducing risks such as single sourcing, delays or insolvency.',null],
+['Production','MES','Manufacturing execution system: records production orders, output and machine data on the shop floor.','make'],
+['Production','OEE','Overall equipment effectiveness: availability × performance × quality.',null],
+['Production','Takt time','Available time divided by customer demand: the pace production must keep.',null],
+['Production','Cycle time','Time to complete one unit or one process step.',null],
+['Production','Throughput','Units completed per period.',null],
+['Production','Bottleneck analysis','Finding the step that limits total output.',null],
+['Production','Just-in-time (JIT)','Material arrives exactly when needed, keeping stock low.',null],
+['Production','Just-in-sequence (JIS)','Parts arrive in the exact order they are used on the line.',null],
+['Production','Kanban','Pull system that uses cards or signals to trigger replenishment.',null],
+['Warehouse','Goods receipt','Checking and booking incoming deliveries into stock.','mrp'],
+['Warehouse','Put-away','Moving received goods to their storage bin.','w:GXO Logistics and Amazon CGN9 (goods receipt and staging)'],
+['Warehouse','Slotting','Assigning products to bins so fast movers sit closest to dispatch.','mrp'],
+['Warehouse','Golden zone','Bins near dispatch and at waist height, reserved for fast movers.',null],
+['Warehouse','Batch, wave & zone picking','Ways of grouping orders to cut walking and handling time.',null],
+['Warehouse','Pick productivity','Pick lines per picker hour.','mrp'],
+['Warehouse','Packing & dispatch','Preparing orders for shipment and handing them to carriers.','w:GXO Logistics (picking, labelling and packing apparel orders)'],
+['Warehouse','Cross-docking','Moving goods from inbound to outbound with little or no storage.',null],
+['Warehouse','Kitting','Grouping components into kits before they go to production or customers.',null],
+['Warehouse','WMS / SAP EWM','Warehouse management systems that control bins, tasks and stock movements.',null],
+['Transport','Last-mile delivery','The final step from hub to the customer\'s door.','w:Flink (8 delivery KPIs in last-mile hubs)'],
+['Transport','Delivery promise','The delivery date shown to the customer; must match real transit times.','del'],
+['Transport','Carrier performance analysis','Measuring carrier transit times and on-time rates by route to find where deliveries lose time.','del'],
+['Transport','Route optimisation','Planning routes that cut distance, time and cost.',null],
+['Transport','FTL / LTL','Full truck load versus less than truck load shipments.',null],
+['Transport','Milk run','A fixed route that collects from or delivers to several stops in one loop.',null],
+['Transport','Track & trace','Following shipments in real time.',null],
+['Transport','Network design','Choosing the number and location of warehouses and flows between them.','case'],
+['Transport','Reverse logistics','Returns, repairs and recycling flows back from the customer.','case'],
+['Transport','Closed-loop supply chain','Forward and reverse flows planned together, e.g. for recycling.','case'],
+['Lean & Six Sigma','Lean management','Removing waste so every step adds value for the customer.',null],
+['Lean & Six Sigma','Six Sigma','Data-driven method to reduce variation and defects (I hold a White Belt).',null],
+['Lean & Six Sigma','DMAIC','Define, Measure, Analyse, Improve, Control: the Six Sigma project cycle.','mrp'],
+['Lean & Six Sigma','Root cause analysis','Tracing a problem back to the cause that, if fixed, stops it recurring.','mrp'],
+['Lean & Six Sigma','Pareto analysis','The 80/20 view: the few causes behind most of the problems.','mrp'],
+['Lean & Six Sigma','5 Whys','Asking "why" repeatedly until the root cause appears.',null],
+['Lean & Six Sigma','Ishikawa diagram','Fishbone chart grouping possible causes (man, machine, method, material…).',null],
+['Lean & Six Sigma','PDCA','Plan, Do, Check, Act: the continuous improvement loop.',null],
+['Lean & Six Sigma','5S','Sort, Set in order, Shine, Standardise, Sustain: workplace organisation.',null],
+['Lean & Six Sigma','Kaizen','Small, continuous improvements by the people doing the work.',null],
+['Lean & Six Sigma','Value stream mapping','Mapping material and information flow to find waste and waiting time.',null],
+['Lean & Six Sigma','Muda (7 wastes)','Transport, inventory, motion, waiting, overproduction, over-processing, defects.',null],
+['Lean & Six Sigma','Poka-yoke','Error-proofing a process so mistakes cannot happen.',null],
+['Lean & Six Sigma','Gemba','Going to the real place where the work happens to understand it.',null],
+['KPIs','OTIF','On time in full: share of orders delivered on the promised date with the full quantity.','mrp'],
+['KPIs','On-time delivery','Share of orders delivered on or before the promised date.','del'],
+['KPIs','Lead time','Time from order to receipt.','mrp'],
+['KPIs','Order cycle time','Time from customer order to delivery.','del'],
+['KPIs','Perfect order rate','Orders delivered on time, in full, undamaged and with correct documents.',null],
+['KPIs','MTBF','Mean time between failures: average running time between breakdowns.',null],
+['KPIs','MTTR','Mean time to repair: average time to fix a breakdown.',null],
+['KPIs','Inventory accuracy','Match between system stock and physical stock.','w:GXO Logistics (WMS scanning and quality standards)'],
+['KPIs','Backorder rate','Share of demand that could not be delivered from stock and waits.',null],
+['KPIs','Cost per order / per shipment','Logistics cost divided by orders or shipments handled.',null],
+['Methods & tools','Digital twin','A live virtual model of a real system used to test decisions before acting.','thesis'],
+['Methods & tools','Discrete event simulation','Modelling a process as events over time to test scenarios.','thesis'],
+['Methods & tools','MILP optimisation','Mixed-integer linear programming for decisions such as network design.','case'],
+['Methods & tools','What-if & scenario analysis','Testing how KPIs change if one assumption changes.','del'],
+['Methods & tools','Backtesting','Checking a model on past data it did not see.','sop'],
+['Methods & tools','Control tower','One view of the whole supply chain to spot and act on exceptions.',null],
+['Methods & tools','SAP S/4HANA (MM, WM)','ERP for purchasing, inventory and warehouse processes (TS410 certified).','make'],
+['Methods & tools','Power BI & DAX','Dashboards and data models for KPI reporting.','del'],
+['Methods & tools','SQL & Python','Extracting, cleaning and analysing supply chain data.','sop'],
+['Methods & tools','Excel, VBA & Power Query','Planning models, automation and data preparation.','make'],
+['Methods & tools','Tecnomatix Plant Simulation','Simulation software for warehouse and factory layouts.',null]];
+const AREAS=[
+ {n:'Supply Chain',d:'Planning demand and supply, setting inventory parameters and managing suppliers.',w:'KCM Technologies (procurement and material planning), Gerresheimer (SAP S/4HANA inventory parameters), S&OP and MRP projects.',g:[['Planning','Planning'],['Inventory management','Inventory'],['Procurement','Procurement'],['Production','Production']]},
+ {n:'Logistics',d:'Warehouse processes from goods receipt to dispatch, and structured process improvement.',w:'Amazon CGN9 and GXO Dorsten (goods receipt, picking, packing, dispatch), Flink (last-mile hub operations), master\'s thesis simulating a digital-twin warehouse.',g:[['Warehouse operations','Warehouse'],['Process improvement','Lean & Six Sigma']]},
+ {n:'Analytics',d:'Turning ERP and operations data into KPIs, forecasts and decisions.',w:'Power BI dashboards from SAP and MES data at Gerresheimer, KPI tracking at Flink, forecasting and simulation in my projects.',g:[['KPIs','KPIs'],['Methods & tools','Methods & tools']]},
+ {n:'Transportation',d:'Delivery performance, carrier transit and network design.',w:'Last-mile KPIs at Flink, delivery performance analysis of 96,203 orders (Olist), MILP reverse logistics network case study.',g:[['Transport & distribution','Transport']]}];
+let skT=-1,skA=0;
+const skItems=A=>A.g.map(([lbl,cat])=>[lbl,TERMS.map((t,i)=>[t,i]).filter(([t])=>t[0]===cat&&t[3])]).filter(x=>x[1].length);
+$('#skCards').innerHTML=AREAS.map((A,k)=>{const n=skItems(A).reduce((s,x)=>s+x[1].length,0);return `<button type="button" class="skcard" data-a="${k}"><span class="skn">${A.n}</span><span class="skt">${A.d}</span><span class="skf">${n} core skills <b aria-hidden="true">→</b></span></button>`}).join('');
+function skDef(i){const t=TERMS[i],w=t[3]&&t[3].startsWith('w:');return `<b>${t[1]}</b><p>${t[2]}</p>${w?`<p class="skat">Used at: ${t[3].slice(2)}</p>`:t[3]&&R[t[3]]?`<button type="button" class="lnk" data-r="${t[3]}">Related project: ${R[t[3]].title.split(':')[0]} →</button>`:''}`}
+function openSkill(k){skA=k;skT=-1;const A=AREAS[k];cur='skill';lastFocus=document.activeElement;
+ $('#mt').textContent=A.n;$('#mtag').textContent='Core skills';$('#mtag').className='tag';$('#mtabs').style.display='none';
+ modal.classList.add('on');document.body.style.overflow='hidden';
+ $('#mbody').innerHTML=`<div class="skpop"><p class="skd">${A.d}</p><div class="skgs">${skItems(A).map(([lbl,items])=>`<div class="skg"><h3>${lbl}</h3><div class="skc">${items.map(([t,i])=>`<button type="button" class="term" data-i="${i}" aria-pressed="false">${t[1]}</button>`).join('')}</div></div>`).join('')}</div><div class="skdef" id="skDef" aria-live="polite"><span class="hint">Select a skill for a short definition.</span></div><p class="skw"><b>Where I used it:</b> ${A.w}</p></div>`;
+ $('#mbody').scrollTop=0;$('#mx').focus()}
+$('#skCards').onclick=e=>{const b=e.target.closest('.skcard');if(b)openSkill(+b.dataset.a)};
+$('#mbody').addEventListener('click',e=>{if(cur!=='skill')return;const r=e.target.closest('.skdef [data-r]');if(r){openR(r.dataset.r);return}const b=e.target.closest('.skpop .term');if(!b)return;
+ for(const x of $('#mbody').querySelectorAll('.skpop .term'))x.setAttribute('aria-pressed',x===b);$('#skDef').innerHTML=skDef(+b.dataset.i)});
+/* ---------- software, copy ---------- */
+const SW=[['SAP S/4HANA','MM, WM, MRP parameters, master data',85],['Power BI','DAX, drill-through, what-if, field parameters',90],['Python','pandas, ETL, simulation, forecasting',80],['SQL','extracts from SAP and MES data',75],['Excel','VBA, Power Query, planning models',90],['Oracle','ERP transactions',55],['CargoWise','certified operator',55],['MES data','production &amp; inventory KPIs',60]];
+$('#soft').innerHTML=SW.map(([n,d,v])=>`<div class="tile"><b>${n}</b><span>${d}</span><div class="meter" role="img" aria-label="Usage level ${v} of 100"><i style="width:${v}%"></i></div></div>`).join('');
+
+
+/* ================= hero: supply chain control room ================= */
+const hero=$('#hero');
+const PINS=[
+ {k:'sop',st:'S&OP Planning',n:'S&OP Planning',s:'forecast error 9.8%',p:[-3,13.5,1],c:[-3,1],h:'S&OP: demand plan with a capacity warning',d:'Monthly S&OP on real Olist data: demand review, supply review and a Sep–Dec plan that carries a +71% November peak and a carrier-capacity warning.',kv:[['9.8%','forecast error'],['+71%','Nov peak planned']],line:'From the control tower I plan demand and capacity, month by month.'},
+ {k:'mrp',st:'Procurement',n:'Procurement',s:'supplier OTIF 69% → 88%',p:[-19,6,8],c:[-19,4],h:'Supplier lead times and supplier OTIF',d:'Planned vs actual lead times for 35 vendors. Resetting planned delivery times from goods receipts and switching two slow vendors lifted supplier OTIF from 69% to 88% (simulated SAP data).',kv:[['69% → 88%','supplier OTIF'],['9','vendors 20%+ slow']],line:'Here I check suppliers: planned versus real lead times.'},
+ {k:'make',st:'Production',n:'Production',s:'stock-outs −15%',p:[-4,8.5,-12],c:[-3,-11],h:'Production output and material availability at Gerresheimer',d:'Daily production KPI reports and Power BI dashboards from SAP and MES data. New reorder points and safety stocks for production materials in SAP S/4HANA cut stock-outs by 15%.',kv:[['−15%','stock-outs'],['Daily','KPI report']],line:'At Gerresheimer I reset reorder points and safety stocks in SAP.'},
+ {k:'thesis',st:'Warehousing',n:'Warehousing',s:'−30% order fulfilment time',p:[9,6.5,3],c:[9,3],h:'Digital twin of an SME warehouse',d:'My master\'s thesis: a Python simulation comparing a traditional SME warehouse with a digital-twin-supported one over 365 days. In the model, order fulfilment time fell by 30% and inventory accuracy rose from 87% to 97.8% (synthetic data).',kv:[['−30%','order fulfilment time'],['87% → 97.8%','inventory accuracy']],line:'In the warehouse, MRP settings decide whether orders ship on time.'},
+ {k:'del',st:'Distribution',n:'Distribution',s:'93.2% on time',p:[18,10,-6],c:[17,-6],h:'Delivery performance: seller handover and carrier transit',d:'96,203 real deliveries split into seller handover and carrier transit; every one of the 6,531 late orders traced to its cause.',kv:[['93.2%','on time'],['6,531','late orders traced']],line:'And here I traced why 6,531 orders arrived late.'}];
+function pl(vals,x,y,w,h,mn,mx){return vals.map((v,i)=>v==null?null:`${(x+i*w/(vals.length-1)).toFixed(1)},${(y+h-(v-mn)/(mx-mn)*h).toFixed(1)}`).filter(Boolean).join(' ')}
+function scr(i){const T=(a,b,c)=>`<text x="10" y="17" class="t1">${a}</text><text x="10" y="44" class="t2">${b}</text><text x="10" y="56" class="t3">${c}</text>`;
+ if(i===0){const L=tot.length,all=tot.concat(planT.map(p=>p[4])),n=all.length,mx=Math.max(...all);const xa=k=>10+k*124/(n-1);
+  return T('Plan · S&OP','+71%','Nov 2018 peak in the plan')+`<polyline points="${tot.map((v,k)=>`${xa(k).toFixed(1)},${(88-v/mx*26).toFixed(1)}`).join(' ')}" fill="none" stroke="#e8eaed" stroke-width="1.8"/><polyline points="${[tot[L-1]].concat(planT.map(p=>p[4])).map((v,k)=>`${xa(L-1+k).toFixed(1)},${(88-v/mx*26).toFixed(1)}`).join(' ')}" fill="none" stroke="#ff8a3d" stroke-width="2" stroke-dasharray="3 2"/>`}
+ if(i===1){const v=vend.slice(0,6),mx=Math.max(...v.map(r=>r[4]));return T('Source · suppliers','69→88%','supplier OTIF after reset')+v.map((r,k)=>{const x=12+k*21,hp=r[3]/mx*26,ha=r[4]/mx*26;return `<rect x="${x}" y="${88-hp}" width="7" height="${hp}" fill="none" stroke="#9aa1a9" stroke-width="1"/><rect x="${x+8}" y="${88-ha}" width="7" height="${ha}" fill="#ff8a3d"/>`}).join('')}
+ if(i===2)return T('Make · plant','−15%','stock-outs at Gerresheimer')+`<rect x="10" y="64" width="112" height="9" rx="2" fill="#4a5159"/><text x="126" y="72" class="t3" text-anchor="end" style="fill:#e8eaed">100</text><rect x="10" y="78" width="95" height="9" rx="2" fill="#ff8a3d"/><text x="110" y="86" class="t3" style="fill:#e8eaed">85</text>`;
+ if(i===3)return T('Warehousing','−30%','order fulfilment time')+`<rect x="10" y="64" width="112" height="9" rx="2" fill="#4a5159"/><text x="126" y="72" class="t3" text-anchor="end" style="fill:#e8eaed">100</text><rect x="10" y="78" width="78" height="9" rx="2" fill="#ff8a3d"/><text x="93" y="86" class="t3" style="fill:#e8eaed">70</text>`;
+ if(i===4){const a=0.932*Math.PI*2,R=17,cx=114,cy=36,ex=cx+R*Math.sin(a),ey=cy-R*Math.cos(a);return T('Deliver · last mile','93.2%','on time · 6,531 late traced')+`<circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="#2a3036" stroke-width="6"/><path d="M${cx} ${cy-R} A${R} ${R} 0 1 1 ${ex.toFixed(1)} ${ey.toFixed(1)}" fill="none" stroke="#ff8a3d" stroke-width="6"/><rect x="10" y="70" width="88" height="7" fill="#ff8a3d"/><rect x="98" y="70" width="34" height="7" fill="#f2b24c"/><rect x="132" y="70" width="2" height="7" fill="#f6e7d2"/><text x="10" y="88" class="t3">carrier 71% · seller 28% · promise 1%</text>`}
+ return `<text x="10" y="18" class="t1">Supply chain portfolio</text><text x="10" y="42" class="t2" style="font-size:17px">Saumil Shah</text>`+['P','S','M','S','D'].map((c,k)=>`<rect x="${10+k*25}" y="54" width="21" height="21" rx="5" fill="none" stroke="#f2b24c" stroke-width="1.2"/><text x="${20.5+k*25}" y="68.5" text-anchor="middle" class="t1" style="fill:#e8eaed">${c}</text>`).join('')+`<text x="10" y="89" class="t3">Pick a stage to begin</text>`}
+const BADGE=['Real data · Olist','Simulated SAP data','Work · Gerresheimer','Thesis · simulation','Real data · Olist'];
+const KPI=[['9.8%','forecast error, S&OP plan'],['69→88%','supplier OTIF after lead-time reset'],['−15%','production material stock-outs'],['−30%','order fulfilment time, warehouse simulation'],['93.2%','on time, 96,203 deliveries']];
+const NODE=['Demand & supply','Suppliers','Plant','Warehouse','Customers'];
+const ICON=[
+ 'M-9 7V-1M-3 7V-7M3 7V-3M9 7V-9',
+ 'M-10-6h20v13h-20zM-10-1h20M-4-6v13M4-6v13',
+ 'M-11 8V-3l6-4v4l6-4v4l6-4V8zM-6 8V3h4v5',
+ 'M-11 8V-3L0-9l11 6V8zM-5 8V1h10v7M-5 4h10',
+ 'M-11 4V-5h12v9M1-2h5l4 4v2h-9M-7 7a2 2 0 1 0 .1 0M6 7a2 2 0 1 0 .1 0'];
+let selected=-1,layout='';
+function geo(){const wide=$('#netSvg').getBoundingClientRect().width>=520||innerWidth>=760;
+ return wide?{vb:'0 0 720 280',r:30,n:[[330,68],[90,184],[270,184],[450,184],[630,184]],lab:'below'}
+            :{vb:'0 0 360 404',r:24,n:[[56,40],[56,128],[56,204],[56,280],[56,356]],lab:'right'}}
+function drawNet(){const g=geo(),N=g.n,R=g.r,svg=$('#netSvg');layout=g.vb;svg.setAttribute('viewBox',g.vb);
+ const fl=[[1,2],[2,3],[3,4]].map(([a,b])=>{const [x1,y1]=N[a],[x2,y2]=N[b],dx=x2-x1,dy=y2-y1,l=Math.hypot(dx,dy);return {a,b,d:`M${(x1+dx/l*(R+6)).toFixed(1)} ${(y1+dy/l*(R+6)).toFixed(1)}L${(x2-dx/l*(R+6)).toFixed(1)} ${(y2-dy/l*(R+6)).toFixed(1)}`}});
+ const pls=[1,2,3,4].map(k=>{const [x1,y1]=N[0],[x2,y2]=N[k],side=g.lab==='right',mx=side?Math.max(2,x1-R-6-k*7):(x1+x2)/2,my=side?(y1+y2)/2:Math.min(y1,y2)+(Math.max(y1,y2)-Math.min(y1,y2))*0.25;const dx=x2-x1,dy=y2-y1,l=Math.hypot(dx,dy);return {k,d:`M${(x1+dx/l*(R+4)).toFixed(1)} ${(y1+dy/l*(R+4)).toFixed(1)}Q${mx.toFixed(1)} ${my.toFixed(1)} ${(x2-dx/l*(R+4)).toFixed(1)} ${(y2-dy/l*(R+4)).toFixed(1)}`}});
+ let h='<defs><marker id="arw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8e969f"/></marker></defs>'+pls.map(p=>`<path class="pl" data-k="${p.k}" d="${p.d}"/>`).join('')+fl.map((f,i)=>`<path class="fl" id="fl${i}" data-a="${f.a}" data-b="${f.b}" d="${f.d}" marker-end="url(#arw)"/>`).join('');
+ h+=N.map(([x,y],i)=>{const top=i===0||g.lab==='right',lx=top?x+R+12:x,ly=top?y-3:y+R+20,anc=top?'start':'middle';
+  return `<g class="nd" data-i="${i}" transform="translate(${x} ${y})"><circle class="ring" r="${R}"/><path class="ic" d="${ICON[i]}" transform="scale(${R/26})"/></g>`+
+   `<g class="nd" data-i="${i}"><text class="nm" x="${lx}" y="${ly}" text-anchor="${anc}">${PINS[i].st}</text><text class="kp" x="${lx}" y="${ly+17}" text-anchor="${anc}">${KPI[i][0]} · ${NODE[i].toLowerCase()}</text></g>`}).join('');
+ svg.innerHTML=h;mark()}
+function tiles(){$('#tiles').innerHTML=PINS.map((p,i)=>`<button type="button" class="kt" data-i="${i}" aria-pressed="false"><span class="st">${p.st}</span><span class="bd">${BADGE[i]}</span><b>${KPI[i][0]}</b><span class="sub">${KPI[i][1]}</span><svg class="mini" viewBox="0 58 144 34" aria-hidden="true">${scr(i)}</svg></button>`).join('')}
+function mark(){const i=selected;
+ document.querySelectorAll('.nd').forEach(n=>n.classList.toggle('on',+n.dataset.i===i));
+ document.querySelectorAll('.fl').forEach(f=>f.classList.toggle('on',i>0&&(+f.dataset.a===i||+f.dataset.b===i)));
+ document.querySelectorAll('.pl').forEach(p=>p.classList.toggle('on',i===0||+p.dataset.k===i));
+ document.querySelectorAll('.kt').forEach(t=>t.setAttribute('aria-pressed',+t.dataset.i===i))}
+function detail(i){const B=$('#detail');B.classList.remove('swap');void B.offsetWidth;B.classList.add('swap');
+ if(i<0){$('#dStage').textContent='Overview';$('#dTitle').textContent='Five functions, one supply chain';
+  $('#dText').textContent='Each function shows one result from my work, studies or projects. Every tile says whether it comes from real data, work, or a simulation.';
+  $('#dMain').textContent='All projects';$('#dSec').hidden=true}
+ else{const p=PINS[i];$('#dStage').textContent=`${p.st} · ${BADGE[i]}`;$('#dTitle').textContent=p.h;$('#dText').textContent=p.d;
+  $('#dMain').textContent='View project';$('#dSec').hidden=i>=4;$('#dSec').textContent='Next: '+PINS[Math.min(i+1,4)].st+' →'}}
+function select(i){selected=i;detail(i);mark()}
+function unselect(){selected=-1;detail(-1);mark()}
+$('#tiles').onclick=e=>{const b=e.target.closest('.kt');if(b){+b.dataset.i===selected?unselect():select(+b.dataset.i)}};
+$('#netSvg').addEventListener('click',e=>{const n=e.target.closest('.nd');if(n){select(+n.dataset.i)}});
+$('#dMain').onclick=()=>{if(selected>=0)openR(PINS[selected].k);else $('#reports').scrollIntoView({behavior:reduce?'auto':'smooth'})};
+$('#dSec').onclick=()=>{if(selected>=0&&selected<4)select(selected+1)};
+addEventListener('resize',()=>{const g=geo();if(g.vb!==layout)drawNet()});
+/* ---------- Gerresheimer dashboards, rebuilt in code (anonymised sample values) ---------- */
+const GX=(()=>{
+ let seed=20240617;const rnd=()=>{seed=(seed*1664525+1013904223)%4294967296;return seed/4294967296};
+ const norm=a=>{const s=a.reduce((x,y)=>x+y,0);return a.map(v=>v/s)};
+ const PG=Array.from({length:10},(_,i)=>'PG-'+String(i+1).padStart(2,'0'));
+ const MAT=Array.from({length:10},(_,i)=>'M-'+(101+i));
+ const pgW=norm(PG.map((_,i)=>Math.pow(0.78,i)*(0.85+rnd()*0.3)));
+ const matW=norm(MAT.map((_,i)=>Math.pow(0.8,i)*(0.85+rnd()*0.3)));
+ const DAYS=Array.from({length:15},(_,i)=>i+1);
+ const LOC={hbw:{n:'High-bay warehouse',base:1450,q:[.74,.17,.09],mt:[.44,.33,.14,.09]},ext:{n:'External warehouse',base:560,q:[.79,.13,.08],mt:[.52,.22,.12,.14]},cr:{n:'Clean room',base:84,q:[.86,.06,.08],mt:[.18,.62,.12,.08]}};
+ const QN={F:'Free',Q:'Quality check',S:'Blocked'},QK=['F','Q','S'],QC={F:'#4f8fd8',Q:'#f2b24c',S:'#ef6a45'};
+ const MT=['FERT','HALB','ROH','VERP'],MTN={FERT:'Finished goods',HALB:'Semi-finished',ROH:'Raw material',VERP:'Packaging'},MTC=['#4f8fd8','#9b7fd9','#f2b24c','#7bd389'];
+ const AGE=['≤30 d','31–50 d','51–100 d','101–200 d','>200 d'],AGEW={F:[.52,.17,.16,.10,.05],Q:[.30,.22,.24,.15,.09],S:[.18,.14,.22,.24,.22]};
+ const dayF={};for(const k in LOC)dayF[k]=DAYS.map(()=>0.9+rnd()*0.2);
+ const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep'];
+ const prod=MON.map((_,m)=>PG.map((_,g)=>Math.round(2.0e6*pgW[g]*10*(0.88+rnd()*0.24)*(m===4?0.82:1))));
+ const IOM=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct'];
+ const rec=IOM.map((_,m)=>Math.round((m===9?0.18:1)*1.0e6*(0.95+rnd()*0.12))),iss=rec.map((r,m)=>Math.round(r*(0.58+rnd()*0.12)));
+ const INVD=Array.from({length:30},(_,i)=>i+1);let lv=52e6;const inv=INVD.map(()=>(lv+=(rnd()-0.48)*1.6e6));
+ const INVM=['May','Jun','Jul','Aug','Sep','Oct'],invPG=INVM.map(()=>PG.map((_,g)=>Math.round(52e6*pgW[g]*(0.9+rnd()*0.2))));
+ const f0=n=>n.toLocaleString('en-GB',{maximumFractionDigits:0}),fM=n=>n>=1e6?(n/1e6).toFixed(n>=1e7?0:1)+'M':n>=1e3?(n/1e3).toFixed(0)+'k':f0(n);
+ const S={page:'wh',loc:'hbw',pg:-1,mt:-1,q:null,m:7,ipg:-1};
+ /* ---- small renderers ---- */
+ const card=(v,l,c='')=>`<div class="gk ${c}"><b>${v}</b><span>${l}</span></div>`;
+ function hbars(items,sel,attr){const mx=Math.max(...items.map(x=>x[1]),1);
+  return `<div class="ghb">${items.map(([l,v,i])=>`<button type="button" class="ghr" data-${attr}="${i}" aria-pressed="${i===sel}"><span class="gl">${l}</span><span class="gt"><i style="width:${(v/mx*100).toFixed(1)}%"></i></span><span class="gv">${fM(v)}</span></button>`).join('')}</div>`}
+ function cols(labels,series,{h=190,stack=true,sel=-1,attr='',fmt=fM,cls=''}={}){const W=560,P=[14,8,24,34],n=labels.length,bw=(W-P[3]-P[1])/n;
+  const tot=labels.map((_,i)=>stack?series.reduce((s,x)=>s+x.v[i],0):Math.max(...series.map(x=>x.v[i])));const mx=Math.max(...tot)*1.12||1,Y=v=>h-P[2]-(v/mx)*(h-P[0]-P[2]);
+  let g='';for(let t=0;t<=3;t++){const v=mx/3*t,y=Y(v);g+=`<line x1="${P[3]}" x2="${W-P[1]}" y1="${y}" y2="${y}" stroke="#262b31"/><text x="${P[3]-6}" y="${y+4}" text-anchor="end" class="gax">${fmt(v)}</text>`}
+  labels.forEach((l,i)=>{const x=P[3]+i*bw;let y0=h-P[2];const op=sel<0||sel===i?1:.35;
+   if(stack)series.forEach(s=>{const hh=h-P[2]-Y(s.v[i]);y0-=hh;g+=`<rect x="${x+bw*.16}" y="${y0}" width="${bw*.68}" height="${Math.max(hh,0)}" fill="${s.c}" opacity="${op}"><title>${l}: ${s.n} ${f0(s.v[i])}</title></rect>`});
+   else series.forEach((s,k)=>{const w=bw*.68/series.length,yy=Y(s.v[i]);g+=`<rect x="${x+bw*.16+k*w}" y="${yy}" width="${w-1}" height="${h-P[2]-yy}" fill="${s.c}" opacity="${op}"><title>${l}: ${s.n} ${f0(s.v[i])}</title></rect>`});
+   g+=`<text x="${x+bw/2}" y="${h-8}" text-anchor="middle" class="gax">${l}</text>`;
+   if(attr)g+=`<rect x="${x}" y="${P[0]}" width="${bw}" height="${h-P[0]-P[2]}" fill="transparent" data-${attr}="${i}" style="cursor:pointer"/>`});
+  return `<svg viewBox="0 0 ${W} ${h}" class="gsv ${cls}" role="img" aria-label="${series.map(s=>s.n).join(', ')} by ${labels.length} periods">${g}</svg>`}
+ function line(labels,v,{h=190}={}){const W=560,P=[14,8,24,40],mn=Math.min(...v)*.97,mx=Math.max(...v)*1.02,X=i=>P[3]+i*(W-P[3]-P[1])/(v.length-1),Y=x=>h-P[2]-(x-mn)/(mx-mn)*(h-P[0]-P[2]);
+  let g='';for(let t=0;t<=3;t++){const x=mn+(mx-mn)/3*t;g+=`<line x1="${P[3]}" x2="${W-P[1]}" y1="${Y(x)}" y2="${Y(x)}" stroke="#262b31"/><text x="${P[3]-6}" y="${Y(x)+4}" text-anchor="end" class="gax">${fM(x)}</text>`}
+  const d=v.map((x,i)=>`${i?'L':'M'}${X(i).toFixed(1)} ${Y(x).toFixed(1)}`).join('');
+  g+=`<path d="${d}L${X(v.length-1)} ${h-P[2]}L${X(0)} ${h-P[2]}Z" fill="rgba(79,143,216,.18)"/><path d="${d}" fill="none" stroke="#4f8fd8" stroke-width="2"/>`;
+  labels.forEach((l,i)=>{if(i%3===0)g+=`<text x="${X(i)}" y="${h-8}" text-anchor="middle" class="gax">${l}</text>`});
+  return `<svg viewBox="0 0 ${W} ${h}" class="gsv" role="img" aria-label="Stock level over ${v.length} days">${g}</svg>`}
+ function donut(vals,sel){const t=vals.reduce((a,b)=>a+b,0);let a=-Math.PI/2,g='';
+  vals.forEach((v,i)=>{const b=a+v/t*Math.PI*2,R=56,r=34,cx=70,cy=70,lg=b-a>Math.PI?1:0,p=(rr,an)=>`${(cx+rr*Math.cos(an)).toFixed(2)} ${(cy+rr*Math.sin(an)).toFixed(2)}`;
+   g+=`<path d="M${p(R,a)}A${R} ${R} 0 ${lg} 1 ${p(R,b)}L${p(r,b)}A${r} ${r} 0 ${lg} 0 ${p(r,a)}Z" fill="${MTC[i]}" opacity="${sel<0||sel===i?1:.3}"><title>${MT[i]}: ${(v/t*100).toFixed(0)}%</title></path>`;a=b});
+  return `<div class="gdn"><svg viewBox="0 0 140 140" width="130" height="130" role="img" aria-label="Pallets by material type">${g}</svg><div class="glg">${MT.map((m,i)=>`<button type="button" data-mt="${i}" aria-pressed="${i===sel}"><i style="background:${MTC[i]}"></i>${MTN[m]} <span>${(vals[i]/t*100).toFixed(0)}%</span></button>`).join('')}</div></div>`}
+ /* ---- pages ---- */
+ function wh(){const L=LOC[S.loc],pf=S.pg<0?1:pgW[S.pg],mf=S.mt<0?1:L.mt[S.mt];
+  const day=q=>DAYS.map((_,d)=>Math.round(L.base*dayF[S.loc][d]*L.q[QK.indexOf(q)]*pf*mf));
+  const ser=QK.filter(q=>!S.q||S.q===q).map(q=>({n:QN[q],c:QC[q],v:day(q)}));
+  const avg=q=>day(q).reduce((a,b)=>a+b,0)/DAYS.length,qf=S.q?L.q[QK.indexOf(S.q)]:1,tot=QK.filter(q=>!S.q||S.q===q).reduce((s,q)=>s+avg(q),0);
+  const pgs=PG.map((p,i)=>[p,L.base*pgW[i]*mf*qf,i]).sort((a,b)=>b[1]-a[1]);
+  const mts=MT.map((_,i)=>L.base*L.mt[i]*pf*qf);
+  const ageRows=QK.filter(q=>!S.q||S.q===q).map(q=>[q,AGE.map((_,k)=>Math.round(avg(q)*AGEW[q][k]))]);
+  const amx=Math.max(...ageRows.flatMap(r=>r[1]));
+  return `<div class="gtool"><div class="gseg" role="group" aria-label="Warehouse">${Object.entries(LOC).map(([k,v])=>`<button type="button" data-loc="${k}" aria-pressed="${S.loc===k}">${v.n}</button>`).join('')}</div>
+   <div class="gseg" role="group" aria-label="Stock status">${['all',...QK].map(q=>`<button type="button" data-q="${q}" aria-pressed="${(S.q||'all')===q}">${q==='all'?'All statuses':QN[q]}</button>`).join('')}</div></div>
+   <div class="gkp">${card(f0(tot),'avg pallets per day','m')}${QK.map(q=>card(f0(avg(q)),`avg pallets · ${QN[q].toLowerCase()}`,S.q&&S.q!==q?'off':'')).join('')}</div>
+   <div class="ggrid"><div class="gc w2"><h4>Pallets per day by stock status</h4>${cols(DAYS,ser,{fmt:f0})}<div class="gleg">${ser.map(s=>`<span><i style="background:${s.c}"></i>${s.n}</span>`).join('')}</div></div>
+   <div class="gc"><h4>Top product groups <small>click to filter</small></h4>${hbars(pgs.slice(0,8),S.pg,'pg')}</div>
+   <div class="gc"><h4>Pallets by material type <small>click to filter</small></h4>${donut(mts,S.mt)}</div>
+   <div class="gc w2"><h4>Stock age by status <small>avg pallets per day</small></h4><table class="gtb"><thead><tr><th>Status</th>${AGE.map(a=>`<th>${a}</th>`).join('')}<th>Total</th></tr></thead><tbody>${ageRows.map(([q,r])=>`<tr><th>${QN[q]}</th>${r.map(v=>`<td style="background:rgba(239,106,69,${(v/amx*.55).toFixed(2)})">${f0(v)}</td>`).join('')}<td><b>${f0(r.reduce((a,b)=>a+b,0))}</b></td></tr>`).join('')}</tbody></table></div></div>`}
+ function inven(){const f=S.ipg<0?1:pgW[S.ipg],v=inv.map(x=>x*f);
+  const mats=MAT.map((m,i)=>[m,52e6*matW[i]*0.6*f,i]).sort((a,b)=>b[1]-a[1]);
+  return `<div class="gtool"><label class="gsel">Product group <select id="gxIpg"><option value="-1">All</option>${PG.map((p,i)=>`<option value="${i}" ${S.ipg===i?'selected':''}>${p}</option>`).join('')}</select></label></div>
+   <div class="gkp">${card(fM(v[v.length-1]),'available stock, last day','m')}${card(fM(Math.max(...v)),'peak in period')}${card(fM(Math.min(...v)),'low in period')}${card(((v[v.length-1]/v[0]-1)*100).toFixed(1)+'%','change over 30 days')}</div>
+   <div class="ggrid"><div class="gc w2"><h4>Available stock per day</h4>${line(INVD,v)}</div>
+   <div class="gc"><h4>Top materials by stock</h4>${hbars(mats.slice(0,8),-1,'none')}</div>
+   <div class="gc w3"><h4>Stock by product group and month</h4><div class="gscr"><table class="gtb"><thead><tr><th>Product group</th>${INVM.map(m=>`<th>${m}</th>`).join('')}</tr></thead><tbody>${PG.map((p,g)=>`<tr${S.ipg===g?' class="on"':''}><th>${p}</th>${INVM.map((_,m)=>`<td>${fM(invPG[m][g])}</td>`).join('')}</tr>`).join('')}</tbody></table></div></div></div>`}
+ function prodP(){const m=S.m,tot=prod.map(r=>r.reduce((a,b)=>a+b,0)),cur=tot[m],prev=m?tot[m-1]:null,va=prev?(cur/prev-1)*100:null;
+  const rows=PG.map((p,g)=>{const a3=m>=3?(prod[m-1][g]+prod[m-2][g]+prod[m-3][g])/3:null;return [p,prod[m][g],a3,a3?(prod[m][g]/a3-1)*100:null]});
+  const mx=Math.max(...rows.map(r=>Math.abs(r[3]||0)),1);
+  return `<div class="gtool"><label class="gsel">Month <select id="gxM">${MON.map((x,i)=>`<option value="${i}" ${m===i?'selected':''}>${x} 2024</option>`).join('')}</select></label><span class="ghint">or click a month in the chart</span></div>
+   <div class="gkp">${card(fM(cur),'good quantity, selected month','m')}${card(prev?fM(prev):'n/a','previous month')}${card(va==null?'n/a':(va>=0?'+':'')+va.toFixed(1)+'%','change vs previous month',va==null?'':va>=0?'up':'dn')}</div>
+   <div class="ggrid"><div class="gc w2"><h4>Good quantity per month</h4>${cols(MON,[{n:'Good quantity',c:'#4f8fd8',v:tot}],{sel:m,attr:'mon',stack:true})}</div>
+   <div class="gc"><h4>Top product groups, ${MON[m]}</h4>${hbars(rows.map((r,i)=>[r[0],r[1],i]).sort((a,b)=>b[1]-a[1]).slice(0,8),-1,'none')}</div>
+   <div class="gc w3"><h4>Variance: selected month vs 3-month average</h4>${m<3?'<p class="ghint">Pick April or later to compare with the three months before.</p>':`<div class="gscr"><table class="gtb gva"><thead><tr><th>Product group</th><th>${MON[m]}</th><th>Avg 3 months</th><th>Variance</th></tr></thead><tbody>${rows.map(r=>`<tr><th>${r[0]}</th><td>${fM(r[1])}</td><td>${fM(r[2])}</td><td><span class="vb"><i class="${r[3]<0?'n':'p'}" style="width:${(Math.abs(r[3])/mx*50).toFixed(1)}%;${r[3]<0?'right:50%':'left:50%'}"></i></span><em class="${r[3]<0?'dn':'up'}">${(r[3]>=0?'+':'')+r[3].toFixed(1)}%</em></td></tr>`).join('')}</tbody></table></div>`}</div></div>`}
+ function io(){const net=rec.map((r,i)=>r-iss[i]);
+  return `<div class="gkp">${card(fM(rec.reduce((a,b)=>a+b,0)),'receipts, Jan–Oct','m')}${card(fM(iss.reduce((a,b)=>a+b,0)),'issues, Jan–Oct')}${card(fM(net.reduce((a,b)=>a+b,0)),'net change')}</div>
+   <div class="ggrid"><div class="gc w3"><h4>Receipts and issues per month</h4>${cols(IOM,[{n:'Receipts',c:'#7bd389',v:rec},{n:'Issues',c:'#ef6a45',v:iss}],{stack:false,h:220})}<div class="gleg"><span><i style="background:#7bd389"></i>Receipts</span><span><i style="background:#ef6a45"></i>Issues</span></div><p class="ghint">October is a part month.</p></div></div>`}
+ const PAGES=[['wh','Warehouse stock'],['inv','Total inventory'],['prod','Production output'],['io','Receipts & issues']];
+ function draw(el){const body={wh,inv:inven,prod:prodP,io}[S.page]();
+  el.innerHTML=`<div class="gx"><div class="gxh"><div><h3>Inventory and production dashboards</h3><p>Rebuilt in code from the Power BI report I built during my internship. Pages, visuals and filters work as in the original. Product groups, materials and all numbers are anonymised sample values, because the plant data is confidential.</p></div></div>
+   <div class="gpg" role="tablist" aria-label="Dashboard pages">${PAGES.map(([k,n])=>`<button type="button" role="tab" data-page="${k}" aria-selected="${S.page===k}">${n}</button>`).join('')}</div>
+   <div class="gbody">${body}</div>${S.pg>=0||S.mt>=0?`<button type="button" class="gclr" data-clr="1">Clear filters</button>`:''}</div>`;
+  el.querySelector('#gxM')?.addEventListener('change',e=>{S.m=+e.target.value;draw(el)});
+  el.querySelector('#gxIpg')?.addEventListener('change',e=>{S.ipg=+e.target.value;draw(el)})}
+ function wire(el){el.addEventListener('click',e=>{const t=e.target.closest('[data-page],[data-loc],[data-q],[data-pg],[data-mt],[data-mon],[data-clr]');if(!t)return;const d=t.dataset;
+  if(d.page){S.page=d.page}else if(d.loc){S.loc=d.loc;S.pg=-1;S.mt=-1}else if(d.q){S.q=d.q==='all'?null:d.q}else if(d.pg!=null&&d.pg!==''){S.pg=S.pg===+d.pg?-1:+d.pg}
+  else if(d.mt){S.mt=S.mt===+d.mt?-1:+d.mt}else if(d.mon){S.m=+d.mon}else if(d.clr){S.pg=-1;S.mt=-1}
+  const y=el.closest('#mbody')?.scrollTop;draw(el);const B=el.closest('#mbody');if(B&&y!=null)B.scrollTop=y;
+  if(d.page){el.querySelector(`[data-page="${d.page}"]`)?.focus()}});}
+ return {mount(el){wire(el);draw(el)}};
+})();
+
+/* CV download: inside the Claude viewer use the downloads capability; elsewhere the plain link works */
+{const links=[...document.querySelectorAll('a[href="Saumil_Shah_CV.pdf"]')];let dl=null,blob=null;
+ if(window.claude&&claude.use){claude.use('downloads').then(ns=>{dl=ns;if(ns)fetch('Saumil_Shah_CV.pdf').then(r=>r.ok?r.blob():null).then(b=>{blob=b}).catch(()=>{})}).catch(()=>{})}
+ const note=(a,t)=>{let n=a.parentElement.querySelector('.dlnote');if(!n){n=document.createElement('span');n.className='dlnote';n.setAttribute('role','status');a.after(n)}n.textContent=t};
+ links.forEach(a=>a.addEventListener('click',e=>{if(!dl)return;e.preventDefault();
+  const go=b=>dl.save({filename:'Saumil_Shah_CV.pdf',data:b}).catch(err=>{if(err&&err.code!=='declined')note(a,'Download not available here. Open the site in a browser to save the CV.')});
+  if(blob)go(blob);else fetch('Saumil_Shah_CV.pdf').then(r=>r.blob()).then(b=>{blob=b;go(b)}).catch(()=>note(a,'Could not load the CV. Please try again.'))}))}
+addEventListener('scroll',()=>$('nav').classList.toggle('solid',scrollY>hero.offsetHeight-70),{passive:true});
+tiles();drawNet();detail(-1);
+}
+</script>
+</body>
+</html>
